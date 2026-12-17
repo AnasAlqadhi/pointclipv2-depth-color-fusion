@@ -1,0 +1,16 @@
+# DECISIONS
+
+One row per decision. Never delete a row; if a decision changes, add a new row that replaces it.
+Topic, dataset, modalities, success criteria, the design freeze and anything about the submission are Anas's calls.
+
+| # | Date | Decision | By | Why |
+|---|---|---|---|---|
+| D1 | 2026-12-10 | Build the practical project on the research project: depth + colour (+ language) reliability-aware fusion (Option 1 of three) | Anas | Reuses the PointCLIP V2 work and its findings (pose sensitivity, weak depth-only accuracy on real scans, test-label prompt search in released code); allows every evaluation the brief requires |
+| D2 | 2026-12-10 | Dataset: official ScanObjectNN raw objects (`object_dataset.zip`), which keep per-point RGB | Anas approved download | Real scans with colour; terms already accepted on 14 Nov 2026 |
+| D3 | 2026-12-10 | All choices on a validation split from training data; test touched once after a written design freeze | Plan (AGENTS rule 3) | Avoids the test-label selection found in the released PointCLIP V2 code |
+| D4 | 2026-12-10 | Frozen CLIP encoders; only a small gate (and the linear-probe control) learn | Plan | Fits the two weeks and the 8 GB laptop GPU; the brief allows frozen encoders |
+| Q1 | open | Report a scene-disjoint test subset (63 objects whose scenes have no training objects) as an extra check, next to the official 587-object test set? | Anas to decide | 524 of 587 official test objects share a scene with training objects; the gate trains on training objects |
+| D5 | 2026-12-10 | Answers Q1: yes. Report every test result twice: on the official 587-object test set (main result) and on the 63 test objects whose scenes have no training objects (scene-disjoint check, with its wider confidence interval stated). The 63-object list is fixed now from the split files only, before any model output exists. | Anas | Shows whether the trained gate benefits from seeing the same rooms; makes the evaluation more honest |
+| D6 | 2026-12-10 | Corruptions fixed before any gate training (`src/corruptions.py`, levels 1–3 a priori). **Gate may train on:** clean, colour_missing, low_light, depth_noise, dropout, yaw. **Held out, never in training (unseen):** colour_shift, occlusion, clutter (background left in), conflict (colour from another object of another class). | Claude proposal, recorded before training; Anas can change it before the freeze | Shows whether the gate generalises to failure types it never saw, not just the ones it was trained on |
+| D7 | 2026-12-10 | Fixed a priori: 2,048 points per object (standard ScanObjectNN size, per-object seed); object-only points as the main input; ViT-B/16; uniform view weights; depth prompt "a depth map of a {}." (research project's plain template), colour prompt "a photo of a {}." (CLIP's standard); depth images fed to CLIP as upstream does (no normalisation), colour images with CLIP's normalisation | Claude, before any result | Avoids any test-set tuning; templates may only be compared on validation (T20) |
+| D8 | 2026-12-10 | Design frozen: FREEZE.md (copy of FREEZE_PROPOSAL.md + hashes of selection.json, run_test.py and src/). Test split unlocked for one run. | Anas ("Approve freeze") | D3 |

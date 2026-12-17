@@ -1,0 +1,70 @@
+{
+  "rule": "first seed with >= 5 val objects per class; scenes until >= 20% of train",
+  "seed": 0,
+  "train_objects": 1851,
+  "val_objects": 464,
+  "train_scenes": 470,
+  "val_scenes": 116,
+  "per_class": {
+    "bag": {
+      "train": 47,
+      "val": 13
+    },
+    "bin": {
+      "train": 137,
+      "val": 24
+    },
+    "box": {
+      "train": 68,
+      "val": 26
+    },
+    "cabinet": {
+      "train": 230,
+      "val": 42
+    },
+    "chair": {
+      "train": 236,
+      "val": 81
+    },
+    "desk": {
+      "train": 104,
+      "val": 15
+    },
+    "display": {
+      "train": 111,
+      "val": 28
+    },
+    "door": {
+      "train": 137,
+      "val": 42
+    },
+    "shelf": {
+      "train": 177,
+      "val": 41
+    },
+    "table": {
+      "train": 155,
+      "val": 33
+    },
+    "bed": {
+      "train": 92,
+      "val": 21
+    },
+    "pillow": {
+      "train": 67,
+      "val": 17
+    },
+    "sink": {
+      "train": 76,
+      "val": 18
+    },
+    "sofa": {
+      "train": 164,
+      "val": 48
+    },
+    "toilet": {
+      "train": 50,
+      "val": 15
+    }
+  }
+}

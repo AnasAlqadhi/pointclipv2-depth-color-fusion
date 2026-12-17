@@ -1,0 +1,16 @@
+
+table · clean scan
+  depth says  table (0.40)
+  colour says table (0.50)
+  gate weight: depth 0.03, colour 0.97
+  fused:      table (0.50)   [true: table -> RIGHT]
+  time 983 ms (render + CLIP + gate, one object; the first call includes GPU warm-up)
+
+table · low light level 3
+  depth says  table (0.40)
+  colour says chair (0.44)
+  gate weight: depth 1.00, colour 0.00
+  fused:      table (0.40)   [true: table -> RIGHT]
+  time 53 ms (render + CLIP + gate, one object; the first call includes GPU warm-up)
+
+saved D:\Projects\school\courses\2026-fall-YZM5110-multimodal-learning\practical\demo\out\typical_then_low_light.png

@@ -1,0 +1,12 @@
+{
+  "note": "measured on the dev laptop (RTX GPU, Windows, below-normal priority, other work running); encoding time = render + CLIP image encoding, batch 24",
+  "encode_both_branches_ms_per_object": 41.2,
+  "encode_colour_branch_only_ms_per_object": 18.84,
+  "images_per_object": 20,
+  "peak_gpu_mb_encoding": 1807.8,
+  "signals_ms_per_object_upper_bound": 0.471,
+  "gate_ms_per_object": 0.0003,
+  "gate_parameters": 737,
+  "gate_input_size": 21,
+  "clip_backbone": "ViT-B/16 (frozen, not trained)"
+}

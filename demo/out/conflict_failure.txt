@@ -1,0 +1,16 @@
+
+box · clean scan
+  depth says  box (0.12)
+  colour says box (0.21)
+  gate weight: depth 0.84, colour 0.16
+  fused:      box (0.14)   [true: box -> RIGHT]
+  time 992 ms (render + CLIP + gate, one object; the first call includes GPU warm-up)
+
+box · colour from another object
+  depth says  box (0.12)
+  colour says bag (0.45)
+  gate weight: depth 0.00, colour 1.00
+  fused:      bag (0.45)   [true: box -> WRONG]
+  time 37 ms (render + CLIP + gate, one object; the first call includes GPU warm-up)
+
+saved D:\Projects\school\courses\2026-fall-YZM5110-multimodal-learning\practical\demo\out\conflict_failure.png

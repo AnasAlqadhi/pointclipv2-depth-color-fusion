@@ -1,0 +1,89 @@
+{
+  "objects": 2902,
+  "test": 587,
+  "train": 2315,
+  "val_objects_in_file": 464,
+  "val_overlaps_test": 0,
+  "all_xyz_finite": true,
+  "object_points_kept": {
+    "min": 1221,
+    "median": 8192.0,
+    "max": 8192,
+    "below_1024": 0,
+    "below_2048": 12
+  },
+  "object_fraction_in_bg_set": {
+    "min": 0.0269775390625,
+    "median": 0.662841796875,
+    "max": 1.0
+  },
+  "rgb_mean_over_objects": [
+    105.69999694824219,
+    94.4000015258789,
+    83.19999694824219
+  ],
+  "rgb_within_object_std_median": 39.73092269897461,
+  "near_grey_point_fraction_median": 0.18438720703125,
+  "per_class": {
+    "bag": {
+      "train": 60,
+      "test": 18
+    },
+    "bin": {
+      "train": 161,
+      "test": 40
+    },
+    "box": {
+      "train": 94,
+      "test": 33
+    },
+    "cabinet": {
+      "train": 272,
+      "test": 75
+    },
+    "chair": {
+      "train": 317,
+      "test": 78
+    },
+    "desk": {
+      "train": 119,
+      "test": 30
+    },
+    "display": {
+      "train": 139,
+      "test": 42
+    },
+    "door": {
+      "train": 179,
+      "test": 42
+    },
+    "shelf": {
+      "train": 218,
+      "test": 49
+    },
+    "table": {
+      "train": 188,
+      "test": 54
+    },
+    "bed": {
+      "train": 113,
+      "test": 22
+    },
+    "pillow": {
+      "train": 84,
+      "test": 21
+    },
+    "sink": {
+      "train": 94,
+      "test": 24
+    },
+    "sofa": {
+      "train": 212,
+      "test": 42
+    },
+    "toilet": {
+      "train": 65,
+      "test": 17
+    }
+  }
+}

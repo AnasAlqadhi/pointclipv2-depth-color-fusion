@@ -1,0 +1,16 @@
+
+bag · clean scan
+  depth says  toilet (0.18)
+  colour says bag (0.24)
+  gate weight: depth 0.01, colour 0.99
+  fused:      bag (0.24)   [true: bag -> RIGHT]
+  time 1081 ms (render + CLIP + gate, one object; the first call includes GPU warm-up)
+
+bag · camera off
+  depth says  toilet (0.18)
+  colour says - (camera off: depth only)
+  gate weight: depth 1.00, colour 0.00
+  fused:      toilet (0.18)   [true: bag -> WRONG]
+  time 62 ms (render + CLIP + gate, one object; the first call includes GPU warm-up)
+
+saved D:\Projects\school\courses\2026-fall-YZM5110-multimodal-learning\practical\demo\out\colour_rescues_depth.png

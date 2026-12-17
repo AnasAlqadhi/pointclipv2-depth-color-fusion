@@ -1,0 +1,22 @@
+{
+  "cases": {
+    "typical_then_low_light": 149,
+    "colour_rescues_depth": 2,
+    "conflict_failure": {
+      "index": 23,
+      "colour_from": 1
+    }
+  },
+  "files": {
+    "typical_then_low_light": "045_00007.bin",
+    "colour_rescues_depth": "041_00052.bin",
+    "conflict_failure": "213_00011.bin"
+  },
+  "expected_depth_weight": {
+    "typical_then_low_light": {
+      "clean:0": 0.02941332943737507,
+      "low_light:3": 0.9999183416366577
+    }
+  },
+  "note": "indices are rows of the test split (src.data.load('test')); picked after the freeze, illustration only"
+}
