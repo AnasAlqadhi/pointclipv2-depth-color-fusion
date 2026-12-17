@@ -83,6 +83,8 @@ Tick a task only when its output exists and has been checked. Put notes or block
 | P4 | Real degraded scans from our robots (normal vs dim light) | A + C | ⬜ | new data | after the course; needs lab time |
 | P5 | Second dataset (OmniObject3D or DTTD) | A + C | ✅ DTTD | `results/pub/dttd_ours_all.md`, `openshape_b32_noswap_dttd_all.md` | DTTD v1 gone (404); DTTD v2 = 14 GB, no low light → Anas decides; OmniObject3D needs Anas's OpenXLab account |
 | P6 | Colour-point foundation model (ULIP-2 / OpenShape) under the same corruptions | C | ✅ OpenShape | `results/pub/openshape_*_val.md` | OpenShape code + weights downloaded 11 Dec; smoke test waits for free RAM; then validation runs |
+| P7 | Follow-up tests on DTTD: all 5 frozen seeds, few-label recalibration, scene-bootstrap intervals | C | ✅ 12 Dec | `results/pub/dttd_extra_tests.md` | F3, F6 in `pub/ANALYSIS_NOTES.md` |
+| P8 | OpenShape + colour fusion with the gate; label-free failure check | C | ✅ 17 Dec | `results/pub/openshape_colour_fusion.md`, `label_free_check.md` | F7, F8; paper angle decided (DECISIONS D10) |
 | P7 | Compare with MVF-PointCLIP and AUAF | C | ⬜ | | after the course; read both first |
 | P8 | Re-run the novelty search before writing a paper | C | ⬜ | | |
 

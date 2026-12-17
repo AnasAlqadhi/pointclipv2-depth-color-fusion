@@ -10,8 +10,13 @@
     the frozen gate does NOT transfer (19.1; all 5 seeds 17.1 ± 1.6): it keeps trusting near-chance depth (7.1).
   - Same gate retrained on DTTD scenes: 32.0, +1.9 pp over colour [+0.3, +3.7]. With 1 label per class a
     one-number fix already falls back to colour (30.1); 10 per class only ties colour. Details: `pub/ANALYSIS_NOTES.md`.
-- 👉 Anas decides the paper angle (e.g. "when reliability gating fails across sensors" or "CLIP colour views vs
-  3D foundation models on real phone scans"). OmniObject3D still needs his OpenXLab account.
+- 17 Dec: OpenShape + our colour with the gate: the ScanObjectNN gate transfers to the phone data (clean 31.9
+    vs colour 30.1 vs our depth-view gate 19.1); trained on DTTD it beats colour everywhere (+2.2 / +2.6 / +1.9,
+    significant). Label-free: on DTTD depth predicts one class for 86% of objects, so the collapse is visible
+    without labels. Details: `pub/ANALYSIS_NOTES.md` F7, F8.
+- Decided 17 Dec (DECISIONS D9–D12, delegated by Anas): diagnostic paper angle; paper files stay out of the
+  course commit/tag; no bigG download; DTTD may appear only in report §8 as post-freeze future work.
+- 👉 Still Anas's: OmniObject3D account (second dataset) if aiming beyond a workshop/SIU paper.
 
 ## ✅ Done
 - Phase 0: data downloaded and MD5-checked, 2,902 objects converted with colour, data checks, validation split (1,851 / 464), unseen-room test list (63, D5).
@@ -52,7 +57,7 @@
 - Nothing.
 
 ## 👉 Anas's steps (all at the end, as Anas asked on 11 Dec)
-1. OK the first local git commit (everything is staged).
+1. ✅ First local commit made 17 Dec (`eb0f357`, course files only; decided by Claude as delegated, D9).
 2. Read QMF (and the other core papers in `docs/LITERATURE.md`).
 3. Rewrite report §1, the §2 novelty statement and §8 in your own words; verify the comparison table.
 4. Approve the public GitHub push + tag `practical-v1` (Claude then puts the URL on page 1).
@@ -61,7 +66,7 @@
 7. Upload the PDF + repo link by 23 Dec.
 
 ## Next for Claude
-Course work: nothing left until Anas's steps above (then: commit, push + tag, final PDF). Paper track: waiting on
+Course work: nothing left until Anas's steps above (then: push + tag, final PDF). Paper track: waiting on
 Anas's decision and the OmniObject3D account.
 
 ## ✅ GPU fixed (17 Dec)
