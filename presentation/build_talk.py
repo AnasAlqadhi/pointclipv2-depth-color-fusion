@@ -292,7 +292,7 @@ for i, (key, lab) in enumerate(cols):
     x = X0 + i * CW
     text(s, x, 1.6, D, 0.5, lab, size=13, bold=True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.BOTTOM)
     tile(s, ASSET / f"fail_{key}_depth.png", x, 2.15, D)
-    tile(s, ASSET / f"fail_{key}_colour.png", x, 3.28, D)  # camera_off: a crossed-out camera icon
+    tile(s, ASSET / f"fail_{key}_colour.png", x, 3.28, D)  # camera_off: same object, colour removed (grey)
 box(s, 0.6, 4.6, 5.95, 1.15, TINT, None)
 text(s, 0.85, 4.6, 5.5, 1.15, [[("Depth breaks ", {"bold": True, "color": DEPTH}),
                                 ("when the scan is noisy, sparse or partly hidden", {})]], size=18,
