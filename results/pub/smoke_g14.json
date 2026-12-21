@@ -1,0 +1,32 @@
+{
+ "model": "g14",
+ "objects": 128,
+ "split": "val",
+ "runs": [
+  {
+   "y_up": true,
+   "colour": true,
+   "acc": 47.7,
+   "ms_per_object": 40.7
+  },
+  {
+   "y_up": true,
+   "colour": false,
+   "acc": 45.3,
+   "ms_per_object": 18.6
+  },
+  {
+   "y_up": false,
+   "colour": true,
+   "acc": 12.5,
+   "ms_per_object": 19.6
+  },
+  {
+   "y_up": false,
+   "colour": false,
+   "acc": 16.4,
+   "ms_per_object": 20.9
+  }
+ ],
+ "use_y_swap": true
+}

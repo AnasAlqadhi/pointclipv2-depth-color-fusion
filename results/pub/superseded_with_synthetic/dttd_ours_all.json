@@ -1,0 +1,208 @@
+{
+ "subset": "all",
+ "objects": 3586,
+ "classes": [
+  "mac cheese",
+  "tomato can",
+  "tuna can",
+  "cereal box",
+  "clam can",
+  "spam",
+  "cheezit box",
+  "mustard",
+  "pop tarts",
+  "black expo marker",
+  "blue expo marker",
+  "pink expo marker",
+  "itoen green tea",
+  "apple",
+  "pear",
+  "pocky pink",
+  "pocky red",
+  "pocky white"
+ ],
+ "conditions": {
+  "clean:0": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.3109313998884551,
+   "equal weights (0.5)": 0.1977133296151701,
+   "frozen gate": 0.20580033463469047,
+   "oracle per-object weight (uses labels)": 0.39012827663134414,
+   "mean gate weight on depth": 0.5999074578285217
+  },
+  "colour_missing:0": {
+   "depth only": 0.08561070831009482,
+   "colour only": NaN,
+   "equal weights (0.5)": 0.08561070831009482,
+   "frozen gate": 0.08561070831009482,
+   "oracle per-object weight (uses labels)": 0.08561070831009482,
+   "mean gate weight on depth": 1.0
+  },
+  "low_light:1": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.2222532069157836,
+   "equal weights (0.5)": 0.1293920803123257,
+   "frozen gate": 0.12967094255437814,
+   "oracle per-object weight (uses labels)": 0.2456776352481874,
+   "mean gate weight on depth": 0.856193482875824
+  },
+  "low_light:2": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.08282208588957055,
+   "equal weights (0.5)": 0.08337981037367541,
+   "frozen gate": 0.08561070831009482,
+   "oracle per-object weight (uses labels)": 0.11126603457891801,
+   "mean gate weight on depth": 0.9826530814170837
+  },
+  "low_light:3": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.06023424428332404,
+   "equal weights (0.5)": 0.07919687674288901,
+   "frozen gate": 0.08533184606804238,
+   "oracle per-object weight (uses labels)": 0.09592861126603458,
+   "mean gate weight on depth": 0.9867483377456665
+  },
+  "depth_noise:1": {
+   "depth only": 0.07529280535415504,
+   "colour only": 0.2643614054656999,
+   "equal weights (0.5)": 0.17345231455660903,
+   "frozen gate": 0.1581148912437256,
+   "oracle per-object weight (uses labels)": 0.3312883435582822,
+   "mean gate weight on depth": 0.6890358924865723
+  },
+  "depth_noise:2": {
+   "depth only": 0.06860011154489683,
+   "colour only": 0.2361963190184049,
+   "equal weights (0.5)": 0.16926938092582264,
+   "frozen gate": 0.1388733965421082,
+   "oracle per-object weight (uses labels)": 0.28667038482989404,
+   "mean gate weight on depth": 0.7515734434127808
+  },
+  "depth_noise:3": {
+   "depth only": 0.06051310652537646,
+   "colour only": 0.22922476296709426,
+   "equal weights (0.5)": 0.16062465142219742,
+   "frozen gate": 0.1260457334076966,
+   "oracle per-object weight (uses labels)": 0.26157278304517567,
+   "mean gate weight on depth": 0.8056462407112122
+  },
+  "dropout:1": {
+   "depth only": 0.08365867261572783,
+   "colour only": 0.2810931399888455,
+   "equal weights (0.5)": 0.18321249302844395,
+   "frozen gate": 0.175404350250976,
+   "oracle per-object weight (uses labels)": 0.354712771890686,
+   "mean gate weight on depth": 0.6521134972572327
+  },
+  "dropout:2": {
+   "depth only": 0.07612939208031233,
+   "colour only": 0.2509760178471835,
+   "equal weights (0.5)": 0.17373117679866146,
+   "frozen gate": 0.14389291689905187,
+   "oracle per-object weight (uses labels)": 0.31762409369771333,
+   "mean gate weight on depth": 0.7098609805107117
+  },
+  "dropout:3": {
+   "depth only": 0.07278304517568321,
+   "colour only": 0.22364751812604575,
+   "equal weights (0.5)": 0.15783602900167318,
+   "frozen gate": 0.11767986614612382,
+   "oracle per-object weight (uses labels)": 0.2573898494143893,
+   "mean gate weight on depth": 0.7630854249000549
+  },
+  "yaw:1": {
+   "depth only": 0.08895705521472393,
+   "colour only": 0.3078639152258784,
+   "equal weights (0.5)": 0.19213608477412158,
+   "frozen gate": 0.2041271611823759,
+   "oracle per-object weight (uses labels)": 0.38315672058003347,
+   "mean gate weight on depth": 0.6089606285095215
+  },
+  "yaw:2": {
+   "depth only": 0.08812046848856665,
+   "colour only": 0.3014500836586726,
+   "equal weights (0.5)": 0.19492470719464586,
+   "frozen gate": 0.19743446737311768,
+   "oracle per-object weight (uses labels)": 0.3747908533184607,
+   "mean gate weight on depth": 0.6177552938461304
+  },
+  "yaw:3": {
+   "depth only": 0.0897936419408812,
+   "colour only": 0.30507529280535417,
+   "equal weights (0.5)": 0.18823201338538761,
+   "frozen gate": 0.19799219185722253,
+   "oracle per-object weight (uses labels)": 0.37785833798103735,
+   "mean gate weight on depth": 0.6194825768470764
+  },
+  "colour_shift:1": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.305633017289459,
+   "equal weights (0.5)": 0.18823201338538761,
+   "frozen gate": 0.1868377021751255,
+   "oracle per-object weight (uses labels)": 0.3714445064138316,
+   "mean gate weight on depth": 0.6568503975868225
+  },
+  "colour_shift:2": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.275515895147797,
+   "equal weights (0.5)": 0.1720580033463469,
+   "frozen gate": 0.16480758505298382,
+   "oracle per-object weight (uses labels)": 0.33602900167317346,
+   "mean gate weight on depth": 0.705023467540741
+  },
+  "colour_shift:3": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.228388176240937,
+   "equal weights (0.5)": 0.1508644729503625,
+   "frozen gate": 0.1346904629113218,
+   "oracle per-object weight (uses labels)": 0.2883435582822086,
+   "mean gate weight on depth": 0.7361238598823547
+  },
+  "occlusion:1": {
+   "depth only": 0.08003346346904629,
+   "colour only": 0.27495817066369216,
+   "equal weights (0.5)": 0.18098159509202455,
+   "frozen gate": 0.16201896263245957,
+   "oracle per-object weight (uses labels)": 0.3524818739542666,
+   "mean gate weight on depth": 0.6515927910804749
+  },
+  "occlusion:2": {
+   "depth only": 0.07863915225878416,
+   "colour only": 0.2534857780256553,
+   "equal weights (0.5)": 0.17261572783045176,
+   "frozen gate": 0.14556609035136642,
+   "oracle per-object weight (uses labels)": 0.32626882320133854,
+   "mean gate weight on depth": 0.6866793632507324
+  },
+  "occlusion:3": {
+   "depth only": 0.07083100948131622,
+   "colour only": 0.24093697713329615,
+   "equal weights (0.5)": 0.17038482989403234,
+   "frozen gate": 0.1369213608477412,
+   "oracle per-object weight (uses labels)": 0.30395984383714447,
+   "mean gate weight on depth": 0.7257856726646423
+  },
+  "conflict:0": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.042387060791968766,
+   "equal weights (0.5)": 0.0566090351366425,
+   "frozen gate": 0.06497490239821528,
+   "oracle per-object weight (uses labels)": 0.11628555493586168,
+   "mean gate weight on depth": 0.6450711488723755
+  }
+ },
+ "seen_mean": {
+  "depth only": 0.08085013146362839,
+  "colour only": 0.2366253378523317,
+  "equal weights (0.5)": 0.15490797546012272,
+  "frozen gate": 0.1465421081985499,
+  "oracle per-object weight (uses labels)": 0.27669110031073224
+ },
+ "unseen_mean (no clutter)": {
+  "depth only": 0.08170663692136085,
+  "colour only": 0.23161501075611501,
+  "equal weights (0.5)": 0.15596366823360688,
+  "frozen gate": 0.14225958090988766,
+  "oracle per-object weight (uses labels)": 0.29925902318540354
+ }
+}

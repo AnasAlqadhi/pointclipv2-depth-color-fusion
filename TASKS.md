@@ -67,10 +67,10 @@ Tick a task only when its output exists and has been checked. Put notes or block
 | T37 | Demo: one typical object, then one degraded/failing case, showing each branch's weight | C | ✅ | `demo/` | `demo/demo.py`, 3 cases in `demo/out/`; no-data example `demo/example_table.npz` |
 | T38 | Demo recording (fallback video) | A | ⬜ | video file | guide ready: `demo/RECORDING_GUIDE.md` (3-min script, commands, where to save) |
 | T39 | Architecture diagram + data-flow diagram | C | ✅ | `report/figures/` | `report/figures/architecture.png` (data flow included) |
-| T40 | Report draft, brief structure §1–§7, AI-use section | C drafts, A owns | ⏳ | `report/` | complete draft in `report/REPORT_DRAFT.md` (all sections, refs, appendices); waits for Anas's §1, §2, §8 |
+| T40 | Report draft, brief structure §1–§7, AI-use section | C drafts, A owns | ⏳ | `report/` | complete draft in `report/REPORT_DRAFT.md`; 21 Dec: full IEEE Access version in `report/ieee_access/` (all sections drafted by Claude at Anas's request); waits for Anas's read-through and edits |
 | T41 | Repository: SETUP (versions, data access), exact commands, configs, seeds, small runnable example, resource needs, reproducibility limits | C | ✅ | `SETUP.md`, `README.md` | `SETUP.md`, `requirements.txt`, README updated |
 | T42 | Push public + tag `practical-v1`; repo URL on report page 1 | A + C | ⬜ | tag | Anas approves the push |
-| T43 | Build `Alqadhi_YZM5110_Practical.pdf` | C | ⏳ | `submission/` | `scripts/build_report.py` → draft PDF (13 pages); final build with `--final` after Anas approves |
+| T43 | Build `Alqadhi_YZM5110_Practical.pdf` | C | ✅ | `submission/` | final `submission/Alqadhi_YZM5110_Practical.pdf` built 21 Dec (11 pages) from `report/ieee_access/` |
 | T44 | Read the whole report, check numbers, rehearse the demo | A | ⬜ | | |
 | T45 | Upload report + repo link to the course system | A | ⬜ | | by 23 Dec |
 

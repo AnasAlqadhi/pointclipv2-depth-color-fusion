@@ -1,6 +1,6 @@
 # STATUS: where we are
 
-**Last updated:** 12 Dec 2026 · **Days left:** 11 (due Wed 23 Dec 2026) · **Phase:** 4 (test done) → 5 · **Plan: 80% done**
+**Last updated:** 21 Dec 2026 · **Days left:** 2 (due Wed 23 Dec 2026) · **Phase:** 4 (test done) → 5 · **Plan: 80% done**
 
 ## Publication track (after the course work, does not affect the report)
 - 12 Dec: all prepared runs finished (`results/pub/`, details in WORK_LOG 12 Dec).
@@ -48,6 +48,18 @@
 - Architecture diagram `report/figures/architecture.png`; `SETUP.md` with every command; no-data example.
 - Post-freeze code changes (gate save/load, upstream path) logged; results unchanged (demo reproduces test weights).
 
+## 📄 FINAL course paper (21 Dec) ← read this first
+- `submission/Alqadhi_YZM5110_Practical.pdf` (11 pages), built from `report/ieee_access/paper_source.md`.
+- Repo URL on page 1: https://github.com/AnasAlqadhi/pointclipv2-depth-color-fusion (tag practical-v1); dead until the push.
+- After the course: Q2 journal plan in `docs/PUBLICATION_TRACK.md` §7 (not IEEE Access).
+
+## 📄 IEEE Access version (21 Dec, superseded by the final paper above)
+- Anas asked for the whole paper rewritten to the course brief + IEEE Access rules. Done as a draft:
+  `submission/Alqadhi_YZM5110_Practical_IEEEAccess_DRAFT.pdf` (11 pages, IEEE Access Word template).
+- Source `report/ieee_access/paper_source.md`; rebuild with `report/ieee_access/build_ieee_access.py`.
+- The DTTD/OpenShape study is now its own post-freeze Section VII (D13, replaces D12). Frozen results unchanged.
+- 👉 Anas's list: `report/ieee_access/CHECKLIST_FOR_ANAS.md` (read/edit text, placeholders, references, push, demo, upload).
+
 ## 📄 Report (11 Dec)
 - `report/REPORT_DRAFT.md` complete: abstract, §1–§8, references, appendices (tables pulled from `results/`).
 - `scripts/build_report.py` → `submission/Alqadhi_YZM5110_Practical_DRAFT.pdf` (13 pages, DRAFT banner).
@@ -59,7 +71,7 @@
 ## 👉 Anas's steps (all at the end, as Anas asked on 11 Dec)
 1. ✅ First local commit made 17 Dec (`eb0f357`, course files only; decided by Claude as delegated, D9).
 2. Read QMF (and the other core papers in `docs/LITERATURE.md`).
-3. Rewrite report §1, the §2 novelty statement and §8 in your own words; verify the comparison table.
+3. Read and edit the IEEE Access draft (21 Dec; Claude drafted all sections at your request); fill the placeholders; check references.
 4. Approve the public GitHub push + tag `practical-v1` (Claude then puts the URL on page 1).
 5. Record the demo with `demo/RECORDING_GUIDE.md`.
 6. Read the whole report, approve → Claude builds the final PDF (`scripts/build_report.py --final`).

@@ -2,6 +2,7 @@
 
 **Course:** YZM5110 Multimodal Learning, Fall 2026 · **Student:** Anas Alqadhi · **Weight:** 30%, individual
 **Due: Wednesday 23 December 2026 (Week 12).** Report PDF + public repository (pinned tag) + demo with a recording.
+**Repository:** https://github.com/AnasAlqadhi/pointclipv2-depth-color-fusion (tag `practical-v1`) · **Final report:** `submission/Alqadhi_YZM5110_Practical.pdf` (source and builder in `report/ieee_access/`).
 
 **Topic (chosen by Anas, 10 Dec 2026):** reliability-aware fusion of depth (geometry), colour (appearance) and
 language for zero-shot object recognition on a robot, on real coloured scans (ScanObjectNN raw objects). It
@@ -32,7 +33,9 @@ row to `../AI_USE.md` (the course requires AI use to be disclosed).
 | `src/` | the system: loader, colour projection, CLIP wrapper, corruptions, reliability gate | yes |
 | `models/gate_seed0.npz` | the frozen gate (737 weights) used by the demo | yes |
 | `results/` | saved tables, predictions, figures | small files yes |
-| `report/` | report draft and figures | yes |
+| `report/` | report draft, figures, final report source (`report/ieee_access/`) | yes |
+| `pub/`, `results/pub/` | post-freeze study (DTTD-Mobile, OpenShape, label-free check): code and saved results, report Section VII | yes (no data) |
+| `submission/` | final report PDF + editable .docx | yes (drafts no) |
 | `demo/` | `demo.py` (one scan end to end), cases, output pictures, synthetic example scan | yes |
 | `SETUP.md` | install, data access, every command in order, seeds, limits | yes |
 | `FREEZE.md` | the frozen design, approved by Anas before the single test run | yes |

@@ -1,0 +1,32 @@
+{
+ "model": "b32",
+ "objects": 128,
+ "split": "val",
+ "runs": [
+  {
+   "y_up": true,
+   "colour": true,
+   "acc": 17.2,
+   "ms_per_object": 162.6
+  },
+  {
+   "y_up": true,
+   "colour": false,
+   "acc": 15.6,
+   "ms_per_object": 6.1
+  },
+  {
+   "y_up": false,
+   "colour": true,
+   "acc": 45.3,
+   "ms_per_object": 5.9
+  },
+  {
+   "y_up": false,
+   "colour": false,
+   "acc": 40.6,
+   "ms_per_object": 6.2
+  }
+ ],
+ "use_y_swap": false
+}

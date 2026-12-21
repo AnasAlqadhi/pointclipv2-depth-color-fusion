@@ -1,0 +1,244 @@
+{
+ "objects": 3586,
+ "scenes": 101,
+ "folds": 5,
+ "seeds": 5,
+ "conditions": {
+  "clean:0": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.3109313998884551,
+   "equal weights (0.5)": 0.1977133296151701,
+   "frozen ScanObjectNN gate": 0.20580033463469047,
+   "conf-only gate trained on DTTD": 0.3102063536643982,
+   "gate trained on DTTD": 0.31578361988067627,
+   "oracle per-object weight (uses labels)": 0.39012827663134414,
+   "mean weight on depth (DTTD gate)": 0.08472646772861481
+  },
+  "colour_missing:0": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.0,
+   "equal weights (0.5)": 0.08561070831009482,
+   "frozen ScanObjectNN gate": 0.08561070831009482,
+   "conf-only gate trained on DTTD": 0.08561071008443832,
+   "gate trained on DTTD": 0.08561071008443832,
+   "oracle per-object weight (uses labels)": 0.08561070831009482,
+   "mean weight on depth (DTTD gate)": 1.0
+  },
+  "low_light:1": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.2222532069157836,
+   "equal weights (0.5)": 0.1293920803123257,
+   "frozen ScanObjectNN gate": 0.12967094255437814,
+   "conf-only gate trained on DTTD": 0.22186279296875,
+   "gate trained on DTTD": 0.2245398610830307,
+   "oracle per-object weight (uses labels)": 0.2456776352481874,
+   "mean weight on depth (DTTD gate)": 0.10222245752811432
+  },
+  "low_light:2": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.08282208588957055,
+   "equal weights (0.5)": 0.08337981037367541,
+   "frozen ScanObjectNN gate": 0.08561070831009482,
+   "conf-only gate trained on DTTD": 0.0817624107003212,
+   "gate trained on DTTD": 0.08276630938053131,
+   "oracle per-object weight (uses labels)": 0.11126603457891801,
+   "mean weight on depth (DTTD gate)": 0.03262920305132866
+  },
+  "low_light:3": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.06023424428332404,
+   "equal weights (0.5)": 0.07919687674288901,
+   "frozen ScanObjectNN gate": 0.08533184606804238,
+   "conf-only gate trained on DTTD": 0.06023424491286278,
+   "gate trained on DTTD": 0.06062464788556099,
+   "oracle per-object weight (uses labels)": 0.09592861126603458,
+   "mean weight on depth (DTTD gate)": 0.022415708750486374
+  },
+  "depth_noise:1": {
+   "depth only": 0.07529280535415504,
+   "colour only": 0.2643614054656999,
+   "equal weights (0.5)": 0.17345231455660903,
+   "frozen ScanObjectNN gate": 0.1581148912437256,
+   "conf-only gate trained on DTTD": 0.2641383111476898,
+   "gate trained on DTTD": 0.26530951261520386,
+   "oracle per-object weight (uses labels)": 0.3312883435582822,
+   "mean weight on depth (DTTD gate)": 0.0886058583855629
+  },
+  "depth_noise:2": {
+   "depth only": 0.06860011154489683,
+   "colour only": 0.2361963190184049,
+   "equal weights (0.5)": 0.16926938092582264,
+   "frozen ScanObjectNN gate": 0.1388733965421082,
+   "conf-only gate trained on DTTD": 0.2354155033826828,
+   "gate trained on DTTD": 0.2422197312116623,
+   "oracle per-object weight (uses labels)": 0.28667038482989404,
+   "mean weight on depth (DTTD gate)": 0.08456994593143463
+  },
+  "depth_noise:3": {
+   "depth only": 0.06051310652537646,
+   "colour only": 0.22922476296709426,
+   "equal weights (0.5)": 0.16062465142219742,
+   "frozen ScanObjectNN gate": 0.1260457334076966,
+   "conf-only gate trained on DTTD": 0.22922475636005402,
+   "gate trained on DTTD": 0.23039598762989044,
+   "oracle per-object weight (uses labels)": 0.26157278304517567,
+   "mean weight on depth (DTTD gate)": 0.04533988609910011
+  },
+  "dropout:1": {
+   "depth only": 0.08365867261572783,
+   "colour only": 0.2810931399888455,
+   "equal weights (0.5)": 0.18321249302844395,
+   "frozen ScanObjectNN gate": 0.175404350250976,
+   "conf-only gate trained on DTTD": 0.2804238498210907,
+   "gate trained on DTTD": 0.2820412814617157,
+   "oracle per-object weight (uses labels)": 0.354712771890686,
+   "mean weight on depth (DTTD gate)": 0.0860661044716835
+  },
+  "dropout:2": {
+   "depth only": 0.07612939208031233,
+   "colour only": 0.2509760178471835,
+   "equal weights (0.5)": 0.17373117679866146,
+   "frozen ScanObjectNN gate": 0.14389291689905187,
+   "conf-only gate trained on DTTD": 0.25047406554222107,
+   "gate trained on DTTD": 0.2592303454875946,
+   "oracle per-object weight (uses labels)": 0.31762409369771333,
+   "mean weight on depth (DTTD gate)": 0.0916391983628273
+  },
+  "dropout:3": {
+   "depth only": 0.07278304517568321,
+   "colour only": 0.22364751812604575,
+   "equal weights (0.5)": 0.15783602900167318,
+   "frozen ScanObjectNN gate": 0.11767986614612382,
+   "conf-only gate trained on DTTD": 0.22281092405319214,
+   "gate trained on DTTD": 0.23034021258354187,
+   "oracle per-object weight (uses labels)": 0.2573898494143893,
+   "mean weight on depth (DTTD gate)": 0.0905664935708046
+  },
+  "yaw:1": {
+   "depth only": 0.08895705521472393,
+   "colour only": 0.3078639152258784,
+   "equal weights (0.5)": 0.19213608477412158,
+   "frozen ScanObjectNN gate": 0.2041271611823759,
+   "conf-only gate trained on DTTD": 0.3069157898426056,
+   "gate trained on DTTD": 0.3073062002658844,
+   "oracle per-object weight (uses labels)": 0.38315672058003347,
+   "mean weight on depth (DTTD gate)": 0.08707711845636368
+  },
+  "yaw:2": {
+   "depth only": 0.08812046848856665,
+   "colour only": 0.3014500836586726,
+   "equal weights (0.5)": 0.19492470719464586,
+   "frozen ScanObjectNN gate": 0.19743446737311768,
+   "conf-only gate trained on DTTD": 0.300334632396698,
+   "gate trained on DTTD": 0.3034578859806061,
+   "oracle per-object weight (uses labels)": 0.3747908533184607,
+   "mean weight on depth (DTTD gate)": 0.08455634862184525
+  },
+  "yaw:3": {
+   "depth only": 0.0897936419408812,
+   "colour only": 0.30507529280535417,
+   "equal weights (0.5)": 0.18823201338538761,
+   "frozen ScanObjectNN gate": 0.19799219185722253,
+   "conf-only gate trained on DTTD": 0.3046290874481201,
+   "gate trained on DTTD": 0.30674847960472107,
+   "oracle per-object weight (uses labels)": 0.37785833798103735,
+   "mean weight on depth (DTTD gate)": 0.08410690724849701
+  },
+  "colour_shift:1": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.305633017289459,
+   "equal weights (0.5)": 0.18823201338538761,
+   "frozen ScanObjectNN gate": 0.1868377021751255,
+   "conf-only gate trained on DTTD": 0.304796427488327,
+   "gate trained on DTTD": 0.306079238653183,
+   "oracle per-object weight (uses labels)": 0.3714445064138316,
+   "mean weight on depth (DTTD gate)": 0.07705599814653397
+  },
+  "colour_shift:2": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.275515895147797,
+   "equal weights (0.5)": 0.1720580033463469,
+   "frozen ScanObjectNN gate": 0.16480758505298382,
+   "conf-only gate trained on DTTD": 0.2750139534473419,
+   "gate trained on DTTD": 0.2795315086841583,
+   "oracle per-object weight (uses labels)": 0.33602900167317346,
+   "mean weight on depth (DTTD gate)": 0.05757761001586914
+  },
+  "colour_shift:3": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.228388176240937,
+   "equal weights (0.5)": 0.1508644729503625,
+   "frozen ScanObjectNN gate": 0.1346904629113218,
+   "conf-only gate trained on DTTD": 0.22805353999137878,
+   "gate trained on DTTD": 0.22950363159179688,
+   "oracle per-object weight (uses labels)": 0.2883435582822086,
+   "mean weight on depth (DTTD gate)": 0.0430389828979969
+  },
+  "occlusion:1": {
+   "depth only": 0.08003346346904629,
+   "colour only": 0.27495817066369216,
+   "equal weights (0.5)": 0.18098159509202455,
+   "frozen ScanObjectNN gate": 0.16201896263245957,
+   "conf-only gate trained on DTTD": 0.27389851212501526,
+   "gate trained on DTTD": 0.27679866552352905,
+   "oracle per-object weight (uses labels)": 0.3524818739542666,
+   "mean weight on depth (DTTD gate)": 0.07561423629522324
+  },
+  "occlusion:2": {
+   "depth only": 0.07863915225878416,
+   "colour only": 0.2534857780256553,
+   "equal weights (0.5)": 0.17261572783045176,
+   "frozen ScanObjectNN gate": 0.14556609035136642,
+   "conf-only gate trained on DTTD": 0.25197991728782654,
+   "gate trained on DTTD": 0.2573340833187103,
+   "oracle per-object weight (uses labels)": 0.32626882320133854,
+   "mean weight on depth (DTTD gate)": 0.07814297080039978
+  },
+  "occlusion:3": {
+   "depth only": 0.07083100948131622,
+   "colour only": 0.24093697713329615,
+   "equal weights (0.5)": 0.17038482989403234,
+   "frozen ScanObjectNN gate": 0.1369213608477412,
+   "conf-only gate trained on DTTD": 0.24082542955875397,
+   "gate trained on DTTD": 0.24573339521884918,
+   "oracle per-object weight (uses labels)": 0.30395984383714447,
+   "mean weight on depth (DTTD gate)": 0.07367649674415588
+  },
+  "conflict:0": {
+   "depth only": 0.08561070831009482,
+   "colour only": 0.042387060791968766,
+   "equal weights (0.5)": 0.0566090351366425,
+   "frozen ScanObjectNN gate": 0.06497490239821528,
+   "conf-only gate trained on DTTD": 0.04227551817893982,
+   "gate trained on DTTD": 0.04339096322655678,
+   "oracle per-object weight (uses labels)": 0.11628555493586168,
+   "mean weight on depth (DTTD gate)": 0.09426327049732208
+  }
+ },
+ "seen_mean_without_camera_off": {
+  "depth only": 0.08048393324466946,
+  "colour only": 0.2366253378523317,
+  "equal weights (0.5)": 0.1602385344716633,
+  "frozen ScanObjectNN gate": 0.1512291389592003,
+  "conf-only gate trained on DTTD": 0.23603328632620665,
+  "gate trained on DTTD": 0.2392895442362015,
+  "oracle per-object weight (uses labels)": 0.29138959200308895
+ },
+ "unseen_mean_no_clutter": {
+  "depth only": 0.08170663692136085,
+  "colour only": 0.23161501075611501,
+  "equal weights (0.5)": 0.15596366823360688,
+  "frozen ScanObjectNN gate": 0.14225958090988766,
+  "conf-only gate trained on DTTD": 0.23097761401108333,
+  "gate trained on DTTD": 0.2340530694595405,
+  "oracle per-object weight (uses labels)": 0.29925902318540354
+ },
+ "clean_gateDTTD_minus_colour_pp": {
+  "mean": 0.48522033832024136,
+  "ci95": [
+   -0.37792682110112785,
+   2.3622047775778983
+  ],
+  "bootstrap": "10,000 resamples of scenes"
+ }
+}

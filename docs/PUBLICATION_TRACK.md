@@ -75,3 +75,29 @@ SIU 2026 https://siu2026.pirireis.edu.tr/en
 | OmniObject3D | OpenXLab `omniobject3d/OmniObject3D-New` | 1.2 TB total; subsets possible | CC BY 4.0 | **Anas must create an OpenXLab account** | 6,000 objects, 190 classes |
 | ULIP-2 PointBERT | link in github.com/salesforce/ULIP README | not confirmed | Salesforce LICENSE.txt (not read) | not confirmed | — |
 Free space on D: 45.5 GB (11 Dec).
+
+## 7. Plan for a Q2 journal (21 Dec 2026, after Anas asked "is it ready for publication?")
+**Verdict (21 Dec):** the IEEE Access draft (`report/ieee_access/`) is right in format but too thin for a journal:
+gain over a confidence-only gate ≈1 point (significant only on seen corruptions); 38% clean accuracy, OpenShape
+alone is stronger on ScanObjectNN; only one real second dataset (DTTD); label-free threshold from 4 broken cases,
+one variant post-hoc; Anas has not yet read the core papers. Anas chose: **not IEEE Access; aim for a Q2 journal,
+after the course upload (23 Dec).**
+
+**New main claim (D10 angle):** a reliability gate that works on one sensor fails silently on another, and the
+failure can be caught cheaply without labels. Show it is general, not a quirk of our pipeline.
+
+| Reviewer question | Work that answers it | Cost |
+|---|---|---|
+| Only your weak depth branch? | Same failure test on several fusion methods (averaging, QMF-style, confidence gate, ours) × 3D backbones (PointCLIP V2, OpenShape, maybe ULIP-2) | light, cached features |
+| Sensor, or new objects/classes? | SUN RGB-D: same scene types and classes from 4 depth sensors → separates sensor change from class change | medium; several-GB download, needs Anas's OK |
+| One real dataset enough? | 3 real sources: SUN RGB-D (4 sensors), DTTD-Mobile (done), OmniObject3D or CO3D | medium; OmniObject3D needs Anas's OpenXLab account |
+| Does the label-free check work? | Freeze the spread rule + threshold in writing BEFORE the new sensors; compare with max-prob, entropy, energy, feature-distance shift detectors (AUROC) | light |
+| What should a user do? | Fix section: label-free fallback + labels-per-class recovery curve on every sensor | light |
+| Is it new? | Anas reads ~8 core papers; check closest: QMF; test-time adaptation under multimodal reliability bias ("READ", ICLR 2024 — verify); dataset-shift detection ("Failing loudly", 2019 — verify) | Anas's reading |
+
+- Risk: the silent failure may not appear across SUN RGB-D sensors → still a finding ("depends on X"), story changes.
+- Time: ≈4–6 weeks after 23 Dec; fits the dev laptop as light jobs.
+- Venue types: applied vision / sensors journals (e.g. Pattern Recognition Letters, Machine Vision and Applications,
+  Image and Vision Computing, IEEE Sensors Journal, Sensors). **Check the quartile on SJR/JCR for the current year.**
+- 👉 Anas: course upload first; approve SUN RGB-D download; OpenXLab account; read the core papers; optionally ask
+  the course teacher to guide or co-author.

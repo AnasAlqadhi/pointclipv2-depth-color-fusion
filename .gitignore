@@ -32,3 +32,4 @@ third_party/
 report/build/
 submission/*_DRAFT.pdf
 *.mp4
+submission/*_DRAFT.docx

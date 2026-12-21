@@ -1,0 +1,1118 @@
+{
+ "hidden": 32,
+ "l2": 0.0001,
+ "seeds": 5,
+ "scanobjectnn_val_b32": {
+  "t_openshape": 1.545203422850437,
+  "fixed_weight": 0.8,
+  "acc": {
+   "clean:0": {
+    "OpenShape only": 0.4913793206214905,
+    "colour only": 0.3211206793785095,
+    "equal weights (0.5)": 0.5,
+    "fixed weight (train NLL)": 0.5129310488700867,
+    "gate": 0.5137931108474731,
+    "_w": 0.8009817004203796,
+    "oracle per-object weight (uses labels)": 0.6012930870056152
+   },
+   "colour_missing:0": {
+    "OpenShape only": 0.44181033968925476,
+    "colour only": 0.0,
+    "equal weights (0.5)": 0.44181033968925476,
+    "fixed weight (train NLL)": 0.44181033968925476,
+    "gate": 0.44181033968925476,
+    "_w": 1.0,
+    "oracle per-object weight (uses labels)": 0.44181033968925476
+   },
+   "low_light:1": {
+    "OpenShape only": 0.4784482717514038,
+    "colour only": 0.2844827473163605,
+    "equal weights (0.5)": 0.4568965435028076,
+    "fixed weight (train NLL)": 0.48706895112991333,
+    "gate": 0.47758620977401733,
+    "_w": 0.837706983089447,
+    "oracle per-object weight (uses labels)": 0.5991379022598267
+   },
+   "low_light:2": {
+    "OpenShape only": 0.45043104887008667,
+    "colour only": 0.23706896603107452,
+    "equal weights (0.5)": 0.4159482717514038,
+    "fixed weight (train NLL)": 0.44396552443504333,
+    "gate": 0.4556034207344055,
+    "_w": 0.89520663022995,
+    "oracle per-object weight (uses labels)": 0.5474137663841248
+   },
+   "low_light:3": {
+    "OpenShape only": 0.43318966031074524,
+    "colour only": 0.25,
+    "equal weights (0.5)": 0.4094827473163605,
+    "fixed weight (train NLL)": 0.43103447556495667,
+    "gate": 0.4400861859321594,
+    "_w": 0.905913233757019,
+    "oracle per-object weight (uses labels)": 0.5193965435028076
+   },
+   "depth_noise:1": {
+    "OpenShape only": 0.44396552443504333,
+    "colour only": 0.22629310190677643,
+    "equal weights (0.5)": 0.4375,
+    "fixed weight (train NLL)": 0.4568965435028076,
+    "gate": 0.4642241299152374,
+    "_w": 0.7490411996841431,
+    "oracle per-object weight (uses labels)": 0.5603448152542114
+   },
+   "depth_noise:2": {
+    "OpenShape only": 0.34913793206214905,
+    "colour only": 0.13146552443504333,
+    "equal weights (0.5)": 0.31681033968925476,
+    "fixed weight (train NLL)": 0.3512931168079376,
+    "gate": 0.3512931168079376,
+    "_w": 0.6586434841156006,
+    "oracle per-object weight (uses labels)": 0.4288793206214905
+   },
+   "depth_noise:3": {
+    "OpenShape only": 0.2284482717514038,
+    "colour only": 0.03879310190677643,
+    "equal weights (0.5)": 0.1767241358757019,
+    "fixed weight (train NLL)": 0.21120689809322357,
+    "gate": 0.19784483313560486,
+    "_w": 0.552478015422821,
+    "oracle per-object weight (uses labels)": 0.31681033968925476
+   },
+   "dropout:1": {
+    "OpenShape only": 0.4612068831920624,
+    "colour only": 0.27586206793785095,
+    "equal weights (0.5)": 0.4612068831920624,
+    "fixed weight (train NLL)": 0.47413793206214905,
+    "gate": 0.4926723539829254,
+    "_w": 0.7842153310775757,
+    "oracle per-object weight (uses labels)": 0.5883620977401733
+   },
+   "dropout:2": {
+    "OpenShape only": 0.43103447556495667,
+    "colour only": 0.24353447556495667,
+    "equal weights (0.5)": 0.3965517282485962,
+    "fixed weight (train NLL)": 0.42456895112991333,
+    "gate": 0.4448275864124298,
+    "_w": 0.7459540367126465,
+    "oracle per-object weight (uses labels)": 0.5301724076271057
+   },
+   "dropout:3": {
+    "OpenShape only": 0.2607758641242981,
+    "colour only": 0.1443965584039688,
+    "equal weights (0.5)": 0.24784483015537262,
+    "fixed weight (train NLL)": 0.26508620381355286,
+    "gate": 0.27112066745758057,
+    "_w": 0.6030992865562439,
+    "oracle per-object weight (uses labels)": 0.3965517282485962
+   },
+   "yaw:1": {
+    "OpenShape only": 0.4978448152542114,
+    "colour only": 0.31896552443504333,
+    "equal weights (0.5)": 0.48706895112991333,
+    "fixed weight (train NLL)": 0.5150862336158752,
+    "gate": 0.5086206793785095,
+    "_w": 0.7896854877471924,
+    "oracle per-object weight (uses labels)": 0.5969827771186829
+   },
+   "yaw:2": {
+    "OpenShape only": 0.48491379618644714,
+    "colour only": 0.3125,
+    "equal weights (0.5)": 0.48275861144065857,
+    "fixed weight (train NLL)": 0.4978448152542114,
+    "gate": 0.5142241716384888,
+    "_w": 0.7873021960258484,
+    "oracle per-object weight (uses labels)": 0.6012930870056152
+   },
+   "yaw:3": {
+    "OpenShape only": 0.506465494632721,
+    "colour only": 0.3125,
+    "equal weights (0.5)": 0.48491379618644714,
+    "fixed weight (train NLL)": 0.5086206793785095,
+    "gate": 0.5193966031074524,
+    "_w": 0.7917729616165161,
+    "oracle per-object weight (uses labels)": 0.6099137663841248
+   },
+   "colour_shift:1": {
+    "OpenShape only": 0.5021551847457886,
+    "colour only": 0.30818966031074524,
+    "equal weights (0.5)": 0.48491379618644714,
+    "fixed weight (train NLL)": 0.506465494632721,
+    "gate": 0.5206896066665649,
+    "_w": 0.7746875882148743,
+    "oracle per-object weight (uses labels)": 0.618534505367279
+   },
+   "colour_shift:2": {
+    "OpenShape only": 0.4892241358757019,
+    "colour only": 0.31681033968925476,
+    "equal weights (0.5)": 0.46336206793785095,
+    "fixed weight (train NLL)": 0.49353447556495667,
+    "gate": 0.5051723718643188,
+    "_w": 0.7506073713302612,
+    "oracle per-object weight (uses labels)": 0.6228448152542114
+   },
+   "colour_shift:3": {
+    "OpenShape only": 0.4676724076271057,
+    "colour only": 0.29956895112991333,
+    "equal weights (0.5)": 0.4568965435028076,
+    "fixed weight (train NLL)": 0.46336206793785095,
+    "gate": 0.47543102502822876,
+    "_w": 0.7194072008132935,
+    "oracle per-object weight (uses labels)": 0.579741358757019
+   },
+   "occlusion:1": {
+    "OpenShape only": 0.38793104887008667,
+    "colour only": 0.26293104887008667,
+    "equal weights (0.5)": 0.39224138855934143,
+    "fixed weight (train NLL)": 0.4030172526836395,
+    "gate": 0.4168103337287903,
+    "_w": 0.7581446170806885,
+    "oracle per-object weight (uses labels)": 0.5193965435028076
+   },
+   "occlusion:2": {
+    "OpenShape only": 0.3318965435028076,
+    "colour only": 0.2090517282485962,
+    "equal weights (0.5)": 0.32758620381355286,
+    "fixed weight (train NLL)": 0.34913793206214905,
+    "gate": 0.34784480929374695,
+    "_w": 0.7331206202507019,
+    "oracle per-object weight (uses labels)": 0.4461206793785095
+   },
+   "occlusion:3": {
+    "OpenShape only": 0.23706896603107452,
+    "colour only": 0.18318966031074524,
+    "equal weights (0.5)": 0.25,
+    "fixed weight (train NLL)": 0.24784483015537262,
+    "gate": 0.2538793087005615,
+    "_w": 0.7179239988327026,
+    "oracle per-object weight (uses labels)": 0.3663793206214905
+   },
+   "clutter:0": {
+    "OpenShape only": 0.5366379022598267,
+    "colour only": 0.3017241358757019,
+    "equal weights (0.5)": 0.5301724076271057,
+    "fixed weight (train NLL)": 0.5366379022598267,
+    "gate": 0.5331896543502808,
+    "_w": 0.8297393918037415,
+    "oracle per-object weight (uses labels)": 0.6573275923728943
+   },
+   "conflict:0": {
+    "OpenShape only": 0.4030172526836395,
+    "colour only": 0.06681034713983536,
+    "equal weights (0.5)": 0.31681033968925476,
+    "fixed weight (train NLL)": 0.3943965435028076,
+    "gate": 0.35732758045196533,
+    "_w": 0.7320194840431213,
+    "oracle per-object weight (uses labels)": 0.4676724076271057
+   }
+  },
+  "means": {
+   "OpenShape only": {
+    "clean": 0.4913793206214905,
+    "seen": 0.42440322041511536,
+    "unseen": 0.41945043206214905
+   },
+   "colour only": {
+    "clean": 0.3211206793785095,
+    "seen": 0.23822945356369019,
+    "unseen": 0.24353447556495667
+   },
+   "equal weights (0.5)": {
+    "clean": 0.5,
+    "seen": 0.40566977858543396,
+    "unseen": 0.40274783968925476
+   },
+   "fixed weight (train NLL)": {
+    "clean": 0.5129310488700867,
+    "seen": 0.429210901260376,
+    "unseen": 0.42429956793785095
+   },
+   "gate": {
+    "clean": 0.5137931108474731,
+    "seen": 0.4347148835659027,
+    "unseen": 0.42629310488700867
+   },
+   "oracle per-object weight (uses labels)": {
+    "clean": 0.6012930870056152,
+    "seen": 0.5305039882659912,
+    "unseen": 0.5347521305084229
+   }
+  },
+  "gate_minus_openshape": {
+   "clean": {
+    "diff_pp": 2.2413792088627815,
+    "ci95": [
+     0.7758621126413345,
+     3.8362067192792892
+    ]
+   },
+   "seen": {
+    "diff_pp": 1.0311669670045376,
+    "ci95": [
+     0.21220145281404257,
+     1.8799733370542526
+    ]
+   },
+   "unseen": {
+    "diff_pp": 0.6842672824859619,
+    "ci95": [
+     -0.19396550487726927,
+     1.5840517356991768
+    ]
+   }
+  },
+  "gate_minus_colour": {
+   "clean": {
+    "diff_pp": 19.267241656780243,
+    "ci95": [
+     14.568966627120972,
+     24.05172437429428
+    ]
+   },
+   "seen": {
+    "diff_pp": 19.648541510105133,
+    "ci95": [
+     16.535061597824097,
+     22.662466764450073
+    ]
+   },
+   "unseen": {
+    "diff_pp": 18.2758629322052,
+    "ci95": [
+     15.215247869491577,
+     21.325430274009705
+    ]
+   }
+  }
+ },
+ "scanobjectnn_val_g14": {
+  "t_openshape": 1.670644197283581,
+  "fixed_weight": 0.9,
+  "acc": {
+   "clean:0": {
+    "OpenShape only": 0.5517241358757019,
+    "colour only": 0.3211206793785095,
+    "equal weights (0.5)": 0.5581896305084229,
+    "fixed weight (train NLL)": 0.556034505367279,
+    "gate": 0.5663793087005615,
+    "_w": 0.8851508498191833,
+    "oracle per-object weight (uses labels)": 0.670258641242981
+   },
+   "colour_missing:0": {
+    "OpenShape only": 0.5344827771186829,
+    "colour only": 0.0,
+    "equal weights (0.5)": 0.5344827771186829,
+    "fixed weight (train NLL)": 0.5344827771186829,
+    "gate": 0.5344827771186829,
+    "_w": 1.0,
+    "oracle per-object weight (uses labels)": 0.5344827771186829
+   },
+   "low_light:1": {
+    "OpenShape only": 0.5,
+    "colour only": 0.2844827473163605,
+    "equal weights (0.5)": 0.4913793206214905,
+    "fixed weight (train NLL)": 0.5107758641242981,
+    "gate": 0.503017246723175,
+    "_w": 0.8890743851661682,
+    "oracle per-object weight (uses labels)": 0.6099137663841248
+   },
+   "low_light:2": {
+    "OpenShape only": 0.5043103694915771,
+    "colour only": 0.23706896603107452,
+    "equal weights (0.5)": 0.45474138855934143,
+    "fixed weight (train NLL)": 0.5043103694915771,
+    "gate": 0.507758617401123,
+    "_w": 0.9178377389907837,
+    "oracle per-object weight (uses labels)": 0.5818965435028076
+   },
+   "low_light:3": {
+    "OpenShape only": 0.506465494632721,
+    "colour only": 0.25,
+    "equal weights (0.5)": 0.4698275923728943,
+    "fixed weight (train NLL)": 0.506465494632721,
+    "gate": 0.5051723718643188,
+    "_w": 0.9249421954154968,
+    "oracle per-object weight (uses labels)": 0.5840517282485962
+   },
+   "depth_noise:1": {
+    "OpenShape only": 0.4482758641242981,
+    "colour only": 0.22629310190677643,
+    "equal weights (0.5)": 0.42241379618644714,
+    "fixed weight (train NLL)": 0.4568965435028076,
+    "gate": 0.4758620858192444,
+    "_w": 0.8281204104423523,
+    "oracle per-object weight (uses labels)": 0.5431034564971924
+   },
+   "depth_noise:2": {
+    "OpenShape only": 0.2887931168079376,
+    "colour only": 0.13146552443504333,
+    "equal weights (0.5)": 0.2198275923728943,
+    "fixed weight (train NLL)": 0.2909482717514038,
+    "gate": 0.2991379499435425,
+    "_w": 0.7828335762023926,
+    "oracle per-object weight (uses labels)": 0.3663793206214905
+   },
+   "depth_noise:3": {
+    "OpenShape only": 0.17456896603107452,
+    "colour only": 0.03879310190677643,
+    "equal weights (0.5)": 0.08836206793785095,
+    "fixed weight (train NLL)": 0.15301723778247833,
+    "gate": 0.14870689809322357,
+    "_w": 0.7098044753074646,
+    "oracle per-object weight (uses labels)": 0.18965516984462738
+   },
+   "dropout:1": {
+    "OpenShape only": 0.5409482717514038,
+    "colour only": 0.27586206793785095,
+    "equal weights (0.5)": 0.5280172228813171,
+    "fixed weight (train NLL)": 0.5387930870056152,
+    "gate": 0.5448275804519653,
+    "_w": 0.8769398927688599,
+    "oracle per-object weight (uses labels)": 0.6206896305084229
+   },
+   "dropout:2": {
+    "OpenShape only": 0.5344827771186829,
+    "colour only": 0.24353447556495667,
+    "equal weights (0.5)": 0.5129310488700867,
+    "fixed weight (train NLL)": 0.5301724076271057,
+    "gate": 0.5418103337287903,
+    "_w": 0.8545785546302795,
+    "oracle per-object weight (uses labels)": 0.6293103694915771
+   },
+   "dropout:3": {
+    "OpenShape only": 0.38146552443504333,
+    "colour only": 0.1443965584039688,
+    "equal weights (0.5)": 0.33836206793785095,
+    "fixed weight (train NLL)": 0.38146552443504333,
+    "gate": 0.3775861859321594,
+    "_w": 0.7404605150222778,
+    "oracle per-object weight (uses labels)": 0.5043103694915771
+   },
+   "yaw:1": {
+    "OpenShape only": 0.5603448152542114,
+    "colour only": 0.31896552443504333,
+    "equal weights (0.5)": 0.5603448152542114,
+    "fixed weight (train NLL)": 0.556034505367279,
+    "gate": 0.5728448033332825,
+    "_w": 0.8802134990692139,
+    "oracle per-object weight (uses labels)": 0.6788793206214905
+   },
+   "yaw:2": {
+    "OpenShape only": 0.5581896305084229,
+    "colour only": 0.3125,
+    "equal weights (0.5)": 0.5495689511299133,
+    "fixed weight (train NLL)": 0.5668103694915771,
+    "gate": 0.5762931108474731,
+    "_w": 0.8848724365234375,
+    "oracle per-object weight (uses labels)": 0.6616379022598267
+   },
+   "yaw:3": {
+    "OpenShape only": 0.5538793206214905,
+    "colour only": 0.3125,
+    "equal weights (0.5)": 0.5431034564971924,
+    "fixed weight (train NLL)": 0.5625,
+    "gate": 0.564224123954773,
+    "_w": 0.8803079724311829,
+    "oracle per-object weight (uses labels)": 0.6551724076271057
+   },
+   "colour_shift:1": {
+    "OpenShape only": 0.5301724076271057,
+    "colour only": 0.30818966031074524,
+    "equal weights (0.5)": 0.5280172228813171,
+    "fixed weight (train NLL)": 0.5323275923728943,
+    "gate": 0.5474137663841248,
+    "_w": 0.8758392333984375,
+    "oracle per-object weight (uses labels)": 0.631465494632721
+   },
+   "colour_shift:2": {
+    "OpenShape only": 0.5280172228813171,
+    "colour only": 0.31681033968925476,
+    "equal weights (0.5)": 0.5193965435028076,
+    "fixed weight (train NLL)": 0.5301724076271057,
+    "gate": 0.5392241477966309,
+    "_w": 0.8688127398490906,
+    "oracle per-object weight (uses labels)": 0.631465494632721
+   },
+   "colour_shift:3": {
+    "OpenShape only": 0.5237069129943848,
+    "colour only": 0.29956895112991333,
+    "equal weights (0.5)": 0.5215517282485962,
+    "fixed weight (train NLL)": 0.5344827771186829,
+    "gate": 0.5487068891525269,
+    "_w": 0.8751527070999146,
+    "oracle per-object weight (uses labels)": 0.6357758641242981
+   },
+   "occlusion:1": {
+    "OpenShape only": 0.48275861144065857,
+    "colour only": 0.26293104887008667,
+    "equal weights (0.5)": 0.45474138855934143,
+    "fixed weight (train NLL)": 0.4892241358757019,
+    "gate": 0.48663797974586487,
+    "_w": 0.8715578317642212,
+    "oracle per-object weight (uses labels)": 0.5862069129943848
+   },
+   "occlusion:2": {
+    "OpenShape only": 0.3642241358757019,
+    "colour only": 0.2090517282485962,
+    "equal weights (0.5)": 0.35991379618644714,
+    "fixed weight (train NLL)": 0.37068966031074524,
+    "gate": 0.38189658522605896,
+    "_w": 0.8481041193008423,
+    "oracle per-object weight (uses labels)": 0.48275861144065857
+   },
+   "occlusion:3": {
+    "OpenShape only": 0.2887931168079376,
+    "colour only": 0.18318966031074524,
+    "equal weights (0.5)": 0.27586206793785095,
+    "fixed weight (train NLL)": 0.28663793206214905,
+    "gate": 0.30474135279655457,
+    "_w": 0.8311646580696106,
+    "oracle per-object weight (uses labels)": 0.4181034564971924
+   },
+   "clutter:0": {
+    "OpenShape only": 0.5991379022598267,
+    "colour only": 0.3017241358757019,
+    "equal weights (0.5)": 0.6012930870056152,
+    "fixed weight (train NLL)": 0.6120689511299133,
+    "gate": 0.6099137663841248,
+    "_w": 0.883313775062561,
+    "oracle per-object weight (uses labels)": 0.6961206793785095
+   },
+   "conflict:0": {
+    "OpenShape only": 0.5043103694915771,
+    "colour only": 0.06681034713983536,
+    "equal weights (0.5)": 0.41163793206214905,
+    "fixed weight (train NLL)": 0.506465494632721,
+    "gate": 0.48620691895484924,
+    "_w": 0.859682023525238,
+    "oracle per-object weight (uses labels)": 0.568965494632721
+   }
+  },
+  "means": {
+   "OpenShape only": {
+    "clean": 0.5517241358757019,
+    "seen": 0.4694960415363312,
+    "unseen": 0.4776400923728943
+   },
+   "colour only": {
+    "clean": 0.3211206793785095,
+    "seen": 0.23822945356369019,
+    "unseen": 0.24353447556495667
+   },
+   "equal weights (0.5)": {
+    "clean": 0.5581896305084229,
+    "seen": 0.4413130283355713,
+    "unseen": 0.4590517282485962
+   },
+   "fixed weight (train NLL)": {
+    "clean": 0.556034505367279,
+    "seen": 0.47032493352890015,
+    "unseen": 0.48275861144065857
+   },
+   "gate": {
+    "clean": 0.5663793087005615,
+    "seen": 0.47566312551498413,
+    "unseen": 0.48809269070625305
+   },
+   "oracle per-object weight (uses labels)": {
+    "clean": 0.670258641242981,
+    "seen": 0.5611737370491028,
+    "unseen": 0.5813577771186829
+   }
+  },
+  "gate_minus_openshape": {
+   "clean": {
+    "diff_pp": 1.465517282485962,
+    "ci95": [
+     0.25862068869173527,
+     2.801724150776863
+    ]
+   },
+   "seen": {
+    "diff_pp": 0.6167105864733458,
+    "ci95": [
+     0.08289098041132092,
+     1.1836866848170757
+    ]
+   },
+   "unseen": {
+    "diff_pp": 1.0452586226165295,
+    "ci95": [
+     0.4418103024363518,
+     1.6756465658545494
+    ]
+   }
+  },
+  "gate_minus_colour": {
+   "clean": {
+    "diff_pp": 24.52586144208908,
+    "ci95": [
+     19.35344934463501,
+     29.655173420906067
+    ]
+   },
+   "seen": {
+    "diff_pp": 23.743370175361633,
+    "ci95": [
+     20.225463807582855,
+     27.287882566452026
+    ]
+   },
+   "unseen": {
+    "diff_pp": 24.45582002401352,
+    "ci95": [
+     20.80819010734558,
+     28.04970145225525
+    ]
+   }
+  }
+ },
+ "dttd_transfer_from_scanobjectnn": {
+  "acc": {
+   "clean:0": {
+    "OpenShape only": 0.2307339459657669,
+    "colour only": 0.3013761341571808,
+    "equal weights (0.5)": 0.31100916862487793,
+    "fixed weight (train NLL)": 0.25275230407714844,
+    "gate": 0.3186238706111908,
+    "_w": 0.4981410503387451,
+    "oracle per-object weight (uses labels)": 0.43256881833076477
+   },
+   "colour_missing:0": {
+    "OpenShape only": 0.0655963271856308,
+    "colour only": 0.0,
+    "equal weights (0.5)": 0.0655963271856308,
+    "fixed weight (train NLL)": 0.0655963271856308,
+    "gate": 0.0655963271856308,
+    "_w": 1.0,
+    "oracle per-object weight (uses labels)": 0.0655963271856308
+   },
+   "low_light:1": {
+    "OpenShape only": 0.13486237823963165,
+    "colour only": 0.20137614011764526,
+    "equal weights (0.5)": 0.19633027911186218,
+    "fixed weight (train NLL)": 0.15504586696624756,
+    "gate": 0.2002752274274826,
+    "_w": 0.653392493724823,
+    "oracle per-object weight (uses labels)": 0.32018348574638367
+   },
+   "low_light:2": {
+    "OpenShape only": 0.04816513881087303,
+    "colour only": 0.08807339519262314,
+    "equal weights (0.5)": 0.07293578237295151,
+    "fixed weight (train NLL)": 0.059633027762174606,
+    "gate": 0.05807339772582054,
+    "_w": 0.90410315990448,
+    "oracle per-object weight (uses labels)": 0.16100917756557465
+   },
+   "low_light:3": {
+    "OpenShape only": 0.03165137767791748,
+    "colour only": 0.07064220309257507,
+    "equal weights (0.5)": 0.04495412856340408,
+    "fixed weight (train NLL)": 0.035779815167188644,
+    "gate": 0.032568808645009995,
+    "_w": 0.9394861459732056,
+    "oracle per-object weight (uses labels)": 0.11284403502941132
+   },
+   "depth_noise:1": {
+    "OpenShape only": 0.21559633314609528,
+    "colour only": 0.2642201781272888,
+    "equal weights (0.5)": 0.2899082601070404,
+    "fixed weight (train NLL)": 0.2513761520385742,
+    "gate": 0.29825687408447266,
+    "_w": 0.46553897857666016,
+    "oracle per-object weight (uses labels)": 0.40596330165863037
+   },
+   "depth_noise:2": {
+    "OpenShape only": 0.19449540972709656,
+    "colour only": 0.25871559977531433,
+    "equal weights (0.5)": 0.2692660689353943,
+    "fixed weight (train NLL)": 0.2243119329214096,
+    "gate": 0.2739449739456177,
+    "_w": 0.4241253733634949,
+    "oracle per-object weight (uses labels)": 0.39816513657569885
+   },
+   "depth_noise:3": {
+    "OpenShape only": 0.1701834797859192,
+    "colour only": 0.2568807303905487,
+    "equal weights (0.5)": 0.21926605701446533,
+    "fixed weight (train NLL)": 0.19357797503471375,
+    "gate": 0.2453210949897766,
+    "_w": 0.3795488774776459,
+    "oracle per-object weight (uses labels)": 0.35550457239151
+   },
+   "dropout:1": {
+    "OpenShape only": 0.22522935271263123,
+    "colour only": 0.2848623991012573,
+    "equal weights (0.5)": 0.30504587292671204,
+    "fixed weight (train NLL)": 0.25366973876953125,
+    "gate": 0.3032110035419464,
+    "_w": 0.50277179479599,
+    "oracle per-object weight (uses labels)": 0.42568808794021606
+   },
+   "dropout:2": {
+    "OpenShape only": 0.2229357808828354,
+    "colour only": 0.2701834738254547,
+    "equal weights (0.5)": 0.2876146733760834,
+    "fixed weight (train NLL)": 0.24724771082401276,
+    "gate": 0.28926604986190796,
+    "_w": 0.49282440543174744,
+    "oracle per-object weight (uses labels)": 0.407798171043396
+   },
+   "dropout:3": {
+    "OpenShape only": 0.21192660927772522,
+    "colour only": 0.2371559590101242,
+    "equal weights (0.5)": 0.2509174346923828,
+    "fixed weight (train NLL)": 0.22889907658100128,
+    "gate": 0.26045870780944824,
+    "_w": 0.47741687297821045,
+    "oracle per-object weight (uses labels)": 0.3614678978919983
+   },
+   "yaw:1": {
+    "OpenShape only": 0.22844037413597107,
+    "colour only": 0.2940366864204407,
+    "equal weights (0.5)": 0.3041284382343292,
+    "fixed weight (train NLL)": 0.25917431712150574,
+    "gate": 0.32045871019363403,
+    "_w": 0.482749342918396,
+    "oracle per-object weight (uses labels)": 0.43073394894599915
+   },
+   "yaw:2": {
+    "OpenShape only": 0.21605505049228668,
+    "colour only": 0.28073394298553467,
+    "equal weights (0.5)": 0.29954129457473755,
+    "fixed weight (train NLL)": 0.2490825653076172,
+    "gate": 0.3088073134422302,
+    "_w": 0.4789513945579529,
+    "oracle per-object weight (uses labels)": 0.4146789014339447
+   },
+   "yaw:3": {
+    "OpenShape only": 0.21422018110752106,
+    "colour only": 0.2825688123703003,
+    "equal weights (0.5)": 0.3018348515033722,
+    "fixed weight (train NLL)": 0.24770642817020416,
+    "gate": 0.2984403669834137,
+    "_w": 0.4813119173049927,
+    "oracle per-object weight (uses labels)": 0.41788992285728455
+   },
+   "colour_shift:1": {
+    "OpenShape only": 0.20871560275554657,
+    "colour only": 0.2972477078437805,
+    "equal weights (0.5)": 0.2958715558052063,
+    "fixed weight (train NLL)": 0.2495412826538086,
+    "gate": 0.30587154626846313,
+    "_w": 0.5037543773651123,
+    "oracle per-object weight (uses labels)": 0.4353210926055908
+   },
+   "colour_shift:2": {
+    "OpenShape only": 0.17385320365428925,
+    "colour only": 0.25871559977531433,
+    "equal weights (0.5)": 0.2550458610057831,
+    "fixed weight (train NLL)": 0.2041284441947937,
+    "gate": 0.25752294063568115,
+    "_w": 0.5005723834037781,
+    "oracle per-object weight (uses labels)": 0.3802752196788788
+   },
+   "colour_shift:3": {
+    "OpenShape only": 0.15688073635101318,
+    "colour only": 0.2096330225467682,
+    "equal weights (0.5)": 0.21467889845371246,
+    "fixed weight (train NLL)": 0.17477063834667206,
+    "gate": 0.20614679157733917,
+    "_w": 0.5132406949996948,
+    "oracle per-object weight (uses labels)": 0.33256879448890686
+   },
+   "occlusion:1": {
+    "OpenShape only": 0.21330274641513824,
+    "colour only": 0.27935779094696045,
+    "equal weights (0.5)": 0.2940366864204407,
+    "fixed weight (train NLL)": 0.24036696553230286,
+    "gate": 0.2895413041114807,
+    "_w": 0.4919854700565338,
+    "oracle per-object weight (uses labels)": 0.4091743230819702
+   },
+   "occlusion:2": {
+    "OpenShape only": 0.21880733966827393,
+    "colour only": 0.2490825653076172,
+    "equal weights (0.5)": 0.27889907360076904,
+    "fixed weight (train NLL)": 0.24495412409305573,
+    "gate": 0.27073395252227783,
+    "_w": 0.48861879110336304,
+    "oracle per-object weight (uses labels)": 0.37935778498649597
+   },
+   "occlusion:3": {
+    "OpenShape only": 0.20642201602458954,
+    "colour only": 0.23532110452651978,
+    "equal weights (0.5)": 0.2642201781272888,
+    "fixed weight (train NLL)": 0.2362385392189026,
+    "gate": 0.25495415925979614,
+    "_w": 0.46470633149147034,
+    "oracle per-object weight (uses labels)": 0.37064221501350403
+   },
+   "conflict:0": {
+    "OpenShape only": 0.0591743104159832,
+    "colour only": 0.0458715595304966,
+    "equal weights (0.5)": 0.055504586547613144,
+    "fixed weight (train NLL)": 0.05596330389380455,
+    "gate": 0.05045871436595917,
+    "_w": 0.4676945209503174,
+    "oracle per-object weight (uses labels)": 0.10779816657304764
+   }
+  },
+  "means": {
+   "OpenShape only": {
+    "clean": 0.2307339459657669,
+    "seen": 0.180345818400383,
+    "unseen": 0.17673657834529877
+   },
+   "colour only": {
+    "clean": 0.3013761341571808,
+    "seen": 0.23775584995746613,
+    "unseen": 0.225032776594162
+   },
+   "equal weights (0.5)": {
+    "clean": 0.31100916862487793,
+    "seen": 0.24251940846443176,
+    "unseen": 0.23689384758472443
+   },
+   "fixed weight (train NLL)": {
+    "clean": 0.25275230407714844,
+    "seen": 0.204481303691864,
+    "unseen": 0.20085188746452332
+   },
+   "gate": {
+    "clean": 0.3186238706111908,
+    "seen": 0.24674665927886963,
+    "unseen": 0.23360419273376465
+   },
+   "oracle per-object weight (uses labels)": {
+    "clean": 0.43256881833076477,
+    "seen": 0.35726889967918396,
+    "unseen": 0.3450196385383606
+   }
+  },
+  "gate_minus_colour": {
+   "clean": {
+    "diff_pp": 1.7247706651687622,
+    "ci95": [
+     -0.9763525348696109,
+     4.760164135021398
+    ]
+   },
+   "seen": {
+    "diff_pp": 0.8990824222564697,
+    "ci95": [
+     -1.2794837617650605,
+     3.2683905887773217
+    ]
+   },
+   "unseen": {
+    "diff_pp": 0.8571426384150982,
+    "ci95": [
+     -0.8132571021618218,
+     2.680855236912972
+    ]
+   }
+  },
+  "gate_minus_openshape": {
+   "clean": {
+    "diff_pp": 8.78899022936821,
+    "ci95": [
+     6.029988010867843,
+     11.621867353189048
+    ]
+   },
+   "seen": {
+    "diff_pp": 6.640084832906723,
+    "ci95": [
+     4.584430887924003,
+     8.766912290958786
+    ]
+   },
+   "unseen": {
+    "diff_pp": 5.686762556433678,
+    "ci95": [
+     3.7786011474863574,
+     7.633255158006867
+    ]
+   }
+  }
+ },
+ "dttd_cv_trained_on_dttd": {
+  "acc": {
+   "clean:0": {
+    "OpenShape only": 0.2307339459657669,
+    "colour only": 0.3013761341571808,
+    "equal weights (0.5)": 0.31100916862487793,
+    "fixed weight (train NLL)": 0.29862385988235474,
+    "gate": 0.3236697018146515,
+    "_w": 0.2248351275920868,
+    "oracle per-object weight (uses labels)": 0.43256881833076477
+   },
+   "colour_missing:0": {
+    "OpenShape only": 0.0655963271856308,
+    "colour only": 0.0,
+    "equal weights (0.5)": 0.0655963271856308,
+    "fixed weight (train NLL)": 0.0655963271856308,
+    "gate": 0.0655963271856308,
+    "_w": 1.0,
+    "oracle per-object weight (uses labels)": 0.0655963271856308
+   },
+   "low_light:1": {
+    "OpenShape only": 0.13486237823963165,
+    "colour only": 0.20137614011764526,
+    "equal weights (0.5)": 0.19633027911186218,
+    "fixed weight (train NLL)": 0.2100917398929596,
+    "gate": 0.23009175062179565,
+    "_w": 0.2121361643075943,
+    "oracle per-object weight (uses labels)": 0.32018348574638367
+   },
+   "low_light:2": {
+    "OpenShape only": 0.04816513881087303,
+    "colour only": 0.08807339519262314,
+    "equal weights (0.5)": 0.07293578237295151,
+    "fixed weight (train NLL)": 0.09036697447299957,
+    "gate": 0.10201834887266159,
+    "_w": 0.10367902368307114,
+    "oracle per-object weight (uses labels)": 0.16100917756557465
+   },
+   "low_light:3": {
+    "OpenShape only": 0.03165137767791748,
+    "colour only": 0.07064220309257507,
+    "equal weights (0.5)": 0.04495412856340408,
+    "fixed weight (train NLL)": 0.07110092043876648,
+    "gate": 0.0742201879620552,
+    "_w": 0.06306982040405273,
+    "oracle per-object weight (uses labels)": 0.11284403502941132
+   },
+   "depth_noise:1": {
+    "OpenShape only": 0.21559633314609528,
+    "colour only": 0.2642201781272888,
+    "equal weights (0.5)": 0.2899082601070404,
+    "fixed weight (train NLL)": 0.263302743434906,
+    "gate": 0.30559632182121277,
+    "_w": 0.2498517781496048,
+    "oracle per-object weight (uses labels)": 0.40596330165863037
+   },
+   "depth_noise:2": {
+    "OpenShape only": 0.19449540972709656,
+    "colour only": 0.25871559977531433,
+    "equal weights (0.5)": 0.2692660689353943,
+    "fixed weight (train NLL)": 0.25,
+    "gate": 0.2946788966655731,
+    "_w": 0.2504573166370392,
+    "oracle per-object weight (uses labels)": 0.39816513657569885
+   },
+   "depth_noise:3": {
+    "OpenShape only": 0.1701834797859192,
+    "colour only": 0.2568807303905487,
+    "equal weights (0.5)": 0.21926605701446533,
+    "fixed weight (train NLL)": 0.24036696553230286,
+    "gate": 0.26266053318977356,
+    "_w": 0.21217983961105347,
+    "oracle per-object weight (uses labels)": 0.35550457239151
+   },
+   "dropout:1": {
+    "OpenShape only": 0.22522935271263123,
+    "colour only": 0.2848623991012573,
+    "equal weights (0.5)": 0.30504587292671204,
+    "fixed weight (train NLL)": 0.2885321080684662,
+    "gate": 0.31541281938552856,
+    "_w": 0.23875325918197632,
+    "oracle per-object weight (uses labels)": 0.42568808794021606
+   },
+   "dropout:2": {
+    "OpenShape only": 0.2229357808828354,
+    "colour only": 0.2701834738254547,
+    "equal weights (0.5)": 0.2876146733760834,
+    "fixed weight (train NLL)": 0.26559633016586304,
+    "gate": 0.3023853302001953,
+    "_w": 0.24803709983825684,
+    "oracle per-object weight (uses labels)": 0.407798171043396
+   },
+   "dropout:3": {
+    "OpenShape only": 0.21192660927772522,
+    "colour only": 0.2371559590101242,
+    "equal weights (0.5)": 0.2509174346923828,
+    "fixed weight (train NLL)": 0.22844037413597107,
+    "gate": 0.26045873761177063,
+    "_w": 0.2579383850097656,
+    "oracle per-object weight (uses labels)": 0.3614678978919983
+   },
+   "yaw:1": {
+    "OpenShape only": 0.22844037413597107,
+    "colour only": 0.2940366864204407,
+    "equal weights (0.5)": 0.3041284382343292,
+    "fixed weight (train NLL)": 0.30000001192092896,
+    "gate": 0.3250458538532257,
+    "_w": 0.22851811349391937,
+    "oracle per-object weight (uses labels)": 0.43073394894599915
+   },
+   "yaw:2": {
+    "OpenShape only": 0.21605505049228668,
+    "colour only": 0.28073394298553467,
+    "equal weights (0.5)": 0.29954129457473755,
+    "fixed weight (train NLL)": 0.2834862470626831,
+    "gate": 0.3177981972694397,
+    "_w": 0.23140490055084229,
+    "oracle per-object weight (uses labels)": 0.4146789014339447
+   },
+   "yaw:3": {
+    "OpenShape only": 0.21422018110752106,
+    "colour only": 0.2825688123703003,
+    "equal weights (0.5)": 0.3018348515033722,
+    "fixed weight (train NLL)": 0.2839449644088745,
+    "gate": 0.31330275535583496,
+    "_w": 0.23172952234745026,
+    "oracle per-object weight (uses labels)": 0.41788992285728455
+   },
+   "colour_shift:1": {
+    "OpenShape only": 0.20871560275554657,
+    "colour only": 0.2972477078437805,
+    "equal weights (0.5)": 0.2958715558052063,
+    "fixed weight (train NLL)": 0.2977064251899719,
+    "gate": 0.31889909505844116,
+    "_w": 0.2263919562101364,
+    "oracle per-object weight (uses labels)": 0.4353210926055908
+   },
+   "colour_shift:2": {
+    "OpenShape only": 0.17385320365428925,
+    "colour only": 0.25871559977531433,
+    "equal weights (0.5)": 0.2550458610057831,
+    "fixed weight (train NLL)": 0.26651376485824585,
+    "gate": 0.27935779094696045,
+    "_w": 0.23609663546085358,
+    "oracle per-object weight (uses labels)": 0.3802752196788788
+   },
+   "colour_shift:3": {
+    "OpenShape only": 0.15688073635101318,
+    "colour only": 0.2096330225467682,
+    "equal weights (0.5)": 0.21467889845371246,
+    "fixed weight (train NLL)": 0.21513761579990387,
+    "gate": 0.225963294506073,
+    "_w": 0.24886703491210938,
+    "oracle per-object weight (uses labels)": 0.33256879448890686
+   },
+   "occlusion:1": {
+    "OpenShape only": 0.21330274641513824,
+    "colour only": 0.27935779094696045,
+    "equal weights (0.5)": 0.2940366864204407,
+    "fixed weight (train NLL)": 0.2839449644088745,
+    "gate": 0.3013761341571808,
+    "_w": 0.22644664347171783,
+    "oracle per-object weight (uses labels)": 0.4091743230819702
+   },
+   "occlusion:2": {
+    "OpenShape only": 0.21880733966827393,
+    "colour only": 0.2490825653076172,
+    "equal weights (0.5)": 0.27889907360076904,
+    "fixed weight (train NLL)": 0.25412842631340027,
+    "gate": 0.27504587173461914,
+    "_w": 0.2404518574476242,
+    "oracle per-object weight (uses labels)": 0.37935778498649597
+   },
+   "occlusion:3": {
+    "OpenShape only": 0.20642201602458954,
+    "colour only": 0.23532110452651978,
+    "equal weights (0.5)": 0.2642201781272888,
+    "fixed weight (train NLL)": 0.2371559590101242,
+    "gate": 0.2598165273666382,
+    "_w": 0.24488139152526855,
+    "oracle per-object weight (uses labels)": 0.37064221501350403
+   },
+   "conflict:0": {
+    "OpenShape only": 0.0591743104159832,
+    "colour only": 0.0458715595304966,
+    "equal weights (0.5)": 0.055504586547613144,
+    "fixed weight (train NLL)": 0.05000000074505806,
+    "gate": 0.04981651157140732,
+    "_w": 0.1968514323234558,
+    "oracle per-object weight (uses labels)": 0.10779816657304764
+   }
+  },
+  "means": {
+   "OpenShape only": {
+    "clean": 0.2307339459657669,
+    "seen": 0.180345818400383,
+    "unseen": 0.17673657834529877
+   },
+   "colour only": {
+    "clean": 0.3013761341571808,
+    "seen": 0.23775584995746613,
+    "unseen": 0.225032776594162
+   },
+   "equal weights (0.5)": {
+    "clean": 0.31100916862487793,
+    "seen": 0.24251940846443176,
+    "unseen": 0.23689384758472443
+   },
+   "fixed weight (train NLL)": {
+    "clean": 0.29862385988235474,
+    "seen": 0.23645025491714478,
+    "unseen": 0.2292267382144928
+   },
+   "gate": {
+    "clean": 0.3236697018146515,
+    "seen": 0.26364150643348694,
+    "unseen": 0.24432504177093506
+   },
+   "oracle per-object weight (uses labels)": {
+    "clean": 0.43256881833076477,
+    "seen": 0.35726889967918396,
+    "unseen": 0.3450196385383606
+   }
+  },
+  "gate_minus_colour": {
+   "clean": {
+    "diff_pp": 2.22935788333416,
+    "ci95": [
+     0.2730621578420759,
+     4.34018815847716
+    ]
+   },
+   "seen": {
+    "diff_pp": 2.5885671377182007,
+    "ci95": [
+     1.3730727607874027,
+     3.908017038857571
+    ]
+   },
+   "unseen": {
+    "diff_pp": 1.9292265176773071,
+    "ci95": [
+     0.8551106164883027,
+     3.085325090662603
+    ]
+   }
+  },
+  "gate_minus_openshape": {
+   "clean": {
+    "diff_pp": 9.293578565120697,
+    "ci95": [
+     5.845217243509988,
+     12.771767557282226
+    ]
+   },
+   "seen": {
+    "diff_pp": 8.329569548368454,
+    "ci95": [
+     5.4898761487072285,
+     11.209163570529451
+    ]
+   },
+   "unseen": {
+    "diff_pp": 6.758847087621689,
+    "ci95": [
+     4.24235843710696,
+     9.33678272586784
+    ]
+   }
+  },
+  "fixed_weight_per_fold": [
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ]
+ }
+}
