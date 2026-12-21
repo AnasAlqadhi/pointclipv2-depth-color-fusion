@@ -42,7 +42,7 @@ Then I turned every object, in steps, and changed nothing else. Accuracy fell fr
 
 ### Slide 8 (25 s)
 
-So three things were still missing. First, only one sense: depth only, so when the scan is bad there is nothing to fall back on. Second, my turning test used clean computer models, not real scans. Third, the released prompts were tuned on the test labels, so the score can be too optimistic. My last slide said the next step was real scans and choices made without the test set. That is what this project does.
+So three things were still missing. First, only one sense: depth only, so when the scan is bad there is nothing to fall back on. Second, my turning test used clean computer models, not real scans. Third, the released sentences were tuned on the test labels; with plain sentences my copy scored only 32.5 percent. My last slide said the next step was real scans and choices made without the test set. That is what this project does.
 
 
 ## Part 3 · What is new
@@ -88,7 +88,7 @@ So, was it worth it? On the same real scans, PointCLIP V2 alone, the method I st
 
 ### Slide 18 (20 s)
 
-Here is the whole story on one slide. Last time: depth only, mainly clean models, prompts tuned on the test set, and one failure. This project: depth and colour weighted per object, real scans and a real phone sensor, every choice on validation with one test run, and nine failures. What is still open: a gate tuned on one sensor can fail on another.
+Here is the whole story on one slide. Last time: depth only, mainly clean models, sentences tuned on the test set, and one failure. This project: depth and colour weighted per object, real scans and a real phone sensor, every choice on validation with one test run, and nine failures. What is still open: a gate tuned on one sensor can fail on another.
 
 ### Slide 19 (15 s)
 
