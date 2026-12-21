@@ -199,7 +199,9 @@ def main():
     if '<div class="appendix">' in body:
         body += "</div>"
     repo = meta.get("repository", "")
-    repo_html = f'<a href="{html.escape(repo)}">{html.escape(repo)}</a>' if repo.startswith("http") else html.escape(repo)
+    url, _, rest = repo.partition(" ")  # link only the URL, not a trailing "(tag ...)"
+    repo_html = (f'<a href="{html.escape(url)}">{html.escape(url)}</a> {html.escape(rest)}'.rstrip()
+                 if url.startswith("http") else html.escape(repo))
     banner = f'<div class="banner">{html.escape(meta["status"])}</div>' if meta.get("status") and not a.final else ""
     head = (f'<h1 class="title">{html.escape(meta.get("title", ""))}</h1>'
             f'<div class="meta"><strong>{html.escape(meta.get("author", ""))}</strong> · {html.escape(meta.get("course", ""))}</div>'
@@ -215,11 +217,15 @@ def main():
     exe = next((b for b in BROWSERS if b.exists()), None) or shutil.which("msedge") or shutil.which("chrome")
     if not exe:
         raise SystemExit(f"no Edge/Chrome found; open {hp} in a browser and print to PDF")
+    pdf.unlink(missing_ok=True)  # so an old PDF is never mistaken for a new one
     prof = Path(tempfile.mkdtemp(prefix="report_pdf_"))  # own profile: do not hand the job to an open browser
+    tmp_pdf = Path(tempfile.mkdtemp(prefix="report_out_")) / pdf.name
     try:
         r = subprocess.run([str(exe), "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={prof}",
-                            "--no-pdf-header-footer", "--allow-file-access-from-files", f"--print-to-pdf={pdf}", hp.as_uri()],
+                            "--no-pdf-header-footer", "--allow-file-access-from-files", f"--print-to-pdf={tmp_pdf}", hp.as_uri()],
                            capture_output=True, text=True, timeout=180)
+        if tmp_pdf.exists():  # the browser writes to its temp folder; copy the result out
+            shutil.copyfile(tmp_pdf, pdf)
     finally:
         shutil.rmtree(prof, ignore_errors=True)
     if not pdf.exists():

@@ -3,7 +3,7 @@
 @top1: Practical project report, YZM5110 Multimodal Learning, Fall 2026. Final version, December 2026.
 @top2: 
 @affil: ^{1}YZM5110 Multimodal Learning, Fall 2026
-@stem: Alqadhi_YZM5110_Practical
+@stem: Alqadhi_YZM5110_Practical_journal_format_DRAFT
 @footer: YZM5110 PRACTICAL PROJECT, FALL 2026
 @logo: no
 @corr: Repository: https://github.com/AnasAlqadhi/pointclipv2-depth-color-fusion (tag practical-v1).

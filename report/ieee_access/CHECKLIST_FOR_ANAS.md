@@ -1,4 +1,10 @@
-# Final course paper: what is done, what Anas must do
+# Journal-format version: notes
+
+**21 Dec, latest:** Anas said the course PDF must follow the course's own criteria, not a journal look. The final
+course PDF is now built from `report/REPORT_DRAFT.md` with `scripts/build_report.py --final` (D14). This folder
+keeps the journal-format version (output `submission/*_journal_format_DRAFT.*`, not committed) for the Q2 plan.
+
+## Earlier note
 
 **21 Dec, later:** Anas asked for the FINAL course paper from this source (not for IEEE Access; a Q2 journal later,
 see `docs/PUBLICATION_TRACK.md` §7). Built: `submission/Alqadhi_YZM5110_Practical.pdf` (+ `.docx`), 11 pages.

@@ -49,7 +49,10 @@
 - Post-freeze code changes (gate save/load, upstream path) logged; results unchanged (demo reproduces test weights).
 
 ## 📄 FINAL course paper (21 Dec) ← read this first
-- `submission/Alqadhi_YZM5110_Practical.pdf` (11 pages), built from `report/ieee_access/paper_source.md`.
+- `submission/Alqadhi_YZM5110_Practical.pdf` (14 pages, course format like the 18 Nov research report, brief
+  structure §1–§8), built with `scripts/build_report.py --final` from `report/REPORT_DRAFT.md`. New: §6.6 phone-sensor
+  study, short AI note, future work. The journal-style version stays in `report/ieee_access/` (D14).
+- ⚠️ Tag `practical-v1` on GitHub still points to the journal-style PDF (6d33675); it must be moved to the new commit (needs Anas's OK).
 - ✅ Pushed public 21 Dec (Anas: "Yes, push it"): https://github.com/AnasAlqadhi/pointclipv2-depth-color-fusion, tag `practical-v1` = commit 6d33675. The link on page 1 works.
 - After the course: Q2 journal plan in `docs/PUBLICATION_TRACK.md` §7 (not IEEE Access).
 

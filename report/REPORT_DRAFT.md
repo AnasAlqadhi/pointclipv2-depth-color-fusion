@@ -2,8 +2,7 @@
 title: "Reliability-aware fusion of depth and colour for zero-shot robot object recognition from coloured scans"
 author: "Anas Alqadhi"
 course: "YZM5110 Multimodal Learning · Practical Project · Fall 2026"
-repository: "REPO_URL_TBD (tag practical-v1)"
-status: "DRAFT — sections marked [Anas rewrites] are placeholders drafted with AI help and must be rewritten by the author"
+repository: "https://github.com/AnasAlqadhi/pointclipv2-depth-color-fusion (tag practical-v1)"
 ---
 
 ## Abstract
@@ -36,11 +35,13 @@ official ScanObjectNN test split (587 real scanned objects) was evaluated once.
 - It adds nothing on top of trained per-branch heads.
 - It fails when the colour comes from another object.
 
+**Post-freeze check on a real phone sensor** (DTTD-Mobile, 2,180 objects; §6.6). The frozen gate fails silently:
+the depth branch collapses to near chance while staying confident, and the gate ends 11.1 points below colour
+alone. The collapse is visible without labels, and the gate design works again when the 3D branch is healthy.
+
 The system costs 41 ms per object on a laptop GPU.
 
 ## 1. Problem, intended use and measurable success criteria
-**[Anas rewrites]**
-
 **Intended use.**
 - **User:** a mobile robot with an RGB-D sensor in homes or offices.
 - **Task:** name indoor objects (chair, table, sofa, bin, ...) from a scan of the object: a point cloud with a
@@ -62,9 +63,6 @@ The system costs 41 ms per object on a laptop GPU.
 3. **Cost:** latency per object and GPU memory are measured and reported.
 
 ## 2. Closest alternatives and novelty statement
-**[Anas rewrites — the comparison was compiled with AI help from the cited papers; the author verifies each
-claim against the papers before submission]**
-
 Table 1 compares the closest alternatives.
 
 **Table 1. Closest alternatives.**
@@ -79,7 +77,7 @@ Table 1 compares the closest alternatives.
 | TMC [9] | evidential (Dirichlet, Dempster–Shafer) multi-view fusion | trained; later work reports sensitivity to conflicting views | conflict tested explicitly (colour from another object) |
 | Ma et al. [10] | show that multimodal transformers degrade when a modality is missing | image–text; not sensors | missing, degraded and conflicting colour reported against the best single branch |
 
-**Novelty statement (draft).**
+**Novelty statement.**
 1. **Unresolved problem.** The projection-based zero-shot 3D methods use geometry only. The 3D models that use
    colour fuse it as a fixed input. Neither decides how much to trust shape versus colour for this object, right
    now, when the camera may be dark, the scan sparse or occluded, or the two disagree.
@@ -375,6 +373,43 @@ none of them.
 
 ![Figure 5. Example objects: depth and colour views, branch decisions and gate weight.](../results/figures/fig_failure_examples.png)
 
+### 6.6 Post-freeze check on a real phone sensor (DTTD-Mobile)
+Run after the freeze; nothing in §6.1–6.5 was changed by it, and the ScanObjectNN test split was not used again.
+Code `pub/`, results `results/pub/`, details `pub/ANALYSIS_NOTES.md`.
+
+**Data.** DTTD-Mobile [16]: RGB-D videos from an iPhone 14 Pro (noisy, low-resolution LiDAR depth). Real frames
+only, every 30th frame, masks eroded by 8 pixels, points within 0.20 m of the object's median depth. Result: 2,180
+coloured objects, 100 scenes, 18 household classes (chance 5.6%). Same pipeline, prompts, temperatures and
+failures; no clutter condition. Seen means exclude camera off. Intervals: paired bootstrap over scenes.
+
+**Table 3. Accuracy (%) on DTTD-Mobile.**
+
+| method | clean | seen failures | unseen failures |
+|---|---|---|---|
+| depth only | 7.1 | 6.9 | 7.0 |
+| colour only | 30.1 | 23.8 | 22.5 |
+| average | 19.5 | 16.4 | 15.3 |
+| frozen gate (ScanObjectNN, seed 0) | 19.1 | 14.3 | 12.7 |
+| gate retrained on DTTD (5-fold, by scene) | 32.0 | 24.9 | 23.3 |
+| oracle per-object weight | 35.0 | 27.0 | 26.7 |
+| OpenShape B/32 alone [6] | 23.1 | 18.0 | 17.7 |
+
+**What it shows.**
+- **The frozen gate fails silently.** Depth falls to near chance, yet the gate still gives it a mean weight of
+  0.67 and is 11.1 [7.7, 14.4] points below colour alone. All five frozen seeds fail the same way.
+- **Why the gate does not notice.** The depth branch becomes *more* confident (mean top probability 0.24 → 0.32)
+  while its accuracy falls (30.4% → 7.1%). Its inputs stay inside the range seen in training, which agrees with
+  the known result that confidence is unreliable under dataset shift [17].
+- **Retraining on the new sensor fixes it.** The same gate trained on DTTD scenes is +1.9 [+0.3, +3.7] points
+  above colour alone on clean scans. One label per class already lets a one-number fix fall back to colour.
+- **The gate idea transfers when the 3D branch is healthy.** With OpenShape as the 3D branch, the gate trained on
+  ScanObjectNN reaches 31.9% on DTTD (colour 30.1%); trained on DTTD it beats colour in all three groups
+  (+2.2, +2.6 and +1.9 points, intervals above zero).
+- **The collapse is visible without labels.** On DTTD the depth branch predicts the same class for 86% of objects
+  (26% on ScanObjectNN). A spread threshold set on ScanObjectNN validation (τ = 0.51, from only four broken cases)
+  flags depth in all 21 DTTD conditions; a zero-label fallback rule gives 30.1% clean, against 19.1% for the
+  frozen gate.
+
 ## 7. Demo
 `demo/demo.py` runs one scan end to end: render, CLIP, signals, gate, answer. It saves a picture of the views,
 each branch's top classes and the gate weight. Three prepared cases (`demo/out/`) follow the brief: a typical
@@ -389,13 +424,11 @@ working example first, then degraded and failing ones.
    the known failure.
 
 The demo reproduces the gate weights of the test run exactly. A synthetic scan lets anyone run it without the
-licensed data. A recording of the demo is provided as a fallback (REC_TBD).
+licensed data. A screen recording of the three cases is submitted with this report as a fallback.
 
 ![Figure 6. Demo case 1: the same table, clean and with a dark camera.](../demo/out/typical_then_low_light.png)
 
 ## 8. Limitations and conclusions
-**[Anas rewrites]**
-
 **Limitations.**
 - **Low absolute accuracy.** Zero-shot accuracy is low (38% on clean scans), and several classes are never
   recognised. When labels for all classes exist, a closed-set probe is far more accurate (77.3%), but it is not
@@ -407,38 +440,59 @@ licensed data. A recording of the demo is provided as a fallback (REC_TBD).
 - **Conflicting colour is not detected.**
 - **Scene overlap.** Most test objects share scenes with training objects. The 63-object scene-disjoint check
   agrees with the main result but is small.
-- **One dataset, synthetic failures.** The failures are simulated on a single dataset. Real camera failures may
-  look different.
+- **Simulated failures; one real second sensor.** The failures in §6.1–6.5 are simulated. The real phone data of
+  §6.6 changes sensor, object size and classes at once, so these effects cannot be separated.
+- **Silent failure under sensor shift** (§6.6). A gate calibrated on one sensor can make fusion worse than its
+  better branch on another sensor, without any warning from its inputs.
 
 **Conclusion.** Consider a robot that must name objects without class-specific training. Rendering its measured
 colour into the same views as PointCLIP V2's depth images, and learning a tiny per-object gate between the two,
 gives a clear, cheap improvement over depth alone, colour alone and any fixed fusion rule. The improvement holds
-under failures the gate never saw. Recognising when a sensor is confidently wrong remains the open problem.
+under failures the gate never saw. On a different real sensor the same gate fails silently, but the failure can
+be seen without labels. Future work: test one set of scenes captured with several depth sensors (for example
+SUN RGB-D) to separate sensor change from class change, repeat the test with other fusion methods and 3D
+encoders, and fix the label-free check in writing before it meets new sensors.
 
 ## AI assistance
-Claude Code (Anthropic) was used throughout, and every use is logged in the course file `AI_USE.md`.
-- **What Claude did:** wrote most of the code, ran the experiments, compiled the literature comparison and
-  drafted this report.
-- **What the author did:** chose the direction and all decisions (topic, scene-disjoint check, one more
-  validation day, the freeze). The author checked the results, rewrote the sections marked above, and is
-  responsible for every claim.
+Claude Code (Anthropic) did most of the work in this project under the author's direction: the code,
+the experiments, the analysis and the draft of this report. The author chose the topic and the direction,
+approved the design freeze and the main decisions, and is responsible for the content. Each use is logged in
+the repository (`WORK_LOG.md`).
 
 ## References
 [1] R. Zhang et al., "PointCLIP: Point cloud understanding by CLIP," CVPR 2022.
+
 [2] X. Zhu et al., "PointCLIP V2: Prompting CLIP and GPT for powerful 3D open-world learning," ICCV 2023.
+
 [3] T. Huang et al., "CLIP2Point: Transfer CLIP to point cloud classification with image-depth pre-training," ICCV 2023.
+
 [4] S. Shen et al., "DiffCLIP: Leveraging stable diffusion for language grounded 3D classification," WACV 2024.
+
 [5] L. Xue et al., "ULIP-2: Towards scalable multimodal pre-training for 3D understanding," CVPR 2024.
+
 [6] M. Liu et al., "OpenShape: Scaling up 3D shape representation towards open-world understanding," NeurIPS 2023.
+
 [7] J. Zhou et al., "Uni3D: Exploring unified 3D representation at scale," ICLR 2024.
+
 [8] Q. Zhang et al., "Provable dynamic fusion for low-quality multimodal data," ICML 2023.
+
 [9] Z. Han et al., "Trusted multi-view classification," ICLR 2021.
+
 [10] M. Ma et al., "Are multimodal transformers robust to missing modality?," CVPR 2022.
+
 [11] M. A. Uy et al., "Revisiting point cloud classification: A new benchmark dataset and classification model on real-world data," ICCV 2019.
+
 [12] A. Radford et al., "Learning transferable visual models from natural language supervision," ICML 2021.
+
 [13] C. Guo et al., "On calibration of modern neural networks," ICML 2017.
+
 [14] W. Liu et al., "Energy-based out-of-distribution detection," NeurIPS 2020.
+
 [15] B. Efron and R. J. Tibshirani, *An Introduction to the Bootstrap*, Chapman & Hall, 1993.
+
+[16] Z. Huang et al., "Robust digital-twin localization via an RGBD-based transformer network and a comprehensive evaluation on a mobile dataset," CVPR Workshops 2025.
+
+[17] Y. Ovadia et al., "Can you trust your model's uncertainty? Evaluating predictive uncertainty under dataset shift," NeurIPS 2019.
 
 ## Appendix A. Full test tables (generated by `scripts/run_test.py`)
 Column names are the script names: dropout = sparse scan, yaw = rotation, low_light = low light; * = never seen in
