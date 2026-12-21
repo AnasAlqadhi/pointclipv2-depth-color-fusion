@@ -89,3 +89,21 @@ save(clean_d, "fail_conflict_depth")
 save(k[V], "fail_conflict_colour")
 save(clean_d, "fail_camera_off_depth")
 print("chair file:", obj.file[chair], "| strip object:", obj.file[other], "| saved to", OUT)
+
+
+# camera off: there is no colour picture at all (the system knows colour is missing and uses depth only),
+# so the talk shows a crossed-out camera icon instead of a render.
+def camera_off_icon(path):
+    from PIL import Image, ImageDraw
+    k = 4
+    im = Image.new("RGB", (224 * k, 224 * k), "white")
+    d = ImageDraw.Draw(im)
+    g, r, lw = (122, 108, 93), (217, 115, 43), 9 * k
+    d.rounded_rectangle([40 * k, 78 * k, 184 * k, 170 * k], radius=16 * k, outline=g, width=lw)
+    d.rounded_rectangle([82 * k, 58 * k, 130 * k, 82 * k], radius=6 * k, outline=g, width=lw)
+    d.ellipse([86 * k, 98 * k, 138 * k, 150 * k], outline=g, width=lw)
+    d.line([46 * k, 48 * k, 180 * k, 190 * k], fill=r, width=12 * k)
+    im.resize((224, 224), Image.LANCZOS).save(path)
+
+
+camera_off_icon(OUT / "fail_camera_off_colour.png")
