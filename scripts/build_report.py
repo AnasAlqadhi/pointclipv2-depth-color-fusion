@@ -28,31 +28,77 @@ BROWSERS = [Path("C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe")
             Path("/usr/bin/google-chrome"), Path("/usr/bin/chromium")]
 
 CSS = """
-@page { size: A4; margin: 20mm 18mm 20mm 18mm;
-        @bottom-center { content: counter(page); font: 9pt Georgia, serif; color: #666; } }
-body { font-family: Georgia, 'Times New Roman', serif; font-size: 10.3pt; line-height: 1.42; color: #1f1f1f; }
-h1.title { font-size: 19pt; line-height: 1.2; margin: 0 0 6pt 0; color: #10294d; }
-.meta { font-size: 10pt; color: #333; margin-bottom: 2pt; }
-.meta a { color: #1757ac; }
+@page { size: A4; margin: 21mm 18mm 19mm 18mm;
+        @top-left { content: "Reliability-aware fusion of depth and colour"; font: 7.8pt 'Segoe UI', Calibri, sans-serif;
+                    color: #7a8496; vertical-align: bottom; padding-bottom: 3mm; }
+        @top-right { content: "A. Alqadhi · YZM5110 Practical Project"; font: 7.8pt 'Segoe UI', Calibri, sans-serif;
+                     color: #7a8496; vertical-align: bottom; padding-bottom: 3mm; }
+        @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 7.8pt 'Segoe UI', Calibri, sans-serif;
+                        color: #7a8496; }
+        @bottom-left { content: "Fall 2026"; font: 7.8pt 'Segoe UI', Calibri, sans-serif; color: #7a8496; } }
+@page :first { @top-left { content: none; } @top-right { content: none; } }
+:root { --navy: #14325c; --accent: #1f6fb2; --rule: #c9d4e3; --soft: #f3f6fa; --ink: #1d1d1f; }
+body { font-family: Cambria, 'Times New Roman', serif; font-size: 10.4pt; line-height: 1.45; color: var(--ink);
+       font-variant-numeric: lining-nums; }
+a { color: var(--accent); text-decoration: none; }
+.cover { border-top: 4pt solid var(--navy); padding-top: 9pt; margin-bottom: 12pt; }
+.kicker { font: 600 8.4pt 'Segoe UI', Calibri, sans-serif; letter-spacing: 0.08em; text-transform: uppercase;
+          color: var(--accent); margin-bottom: 7pt; }
+h1.title { font-family: 'Segoe UI', Calibri, sans-serif; font-weight: 700; font-size: 20.5pt; line-height: 1.18;
+           margin: 0 0 9pt 0; color: var(--navy); }
+.facts { border-collapse: collapse; font: 9.2pt 'Segoe UI', Calibri, sans-serif; width: auto; min-width: 0; margin: 0;
+         break-inside: avoid; }
+.facts td { border: none; padding: 1.2pt 14pt 1.2pt 0; vertical-align: top; }
+.facts td:first-child { color: #6b7280; text-transform: uppercase; font-size: 7.6pt; letter-spacing: 0.06em;
+                        padding-top: 2.4pt; white-space: nowrap; }
 .banner { border: 1.5px solid #c0392b; color: #c0392b; padding: 5pt 8pt; margin: 10pt 0; font-size: 9pt; }
-h2 { font-size: 13.5pt; color: #10294d; margin: 16pt 0 5pt 0; border-bottom: 0.6pt solid #c9d3e0; padding-bottom: 2pt;
-     break-after: avoid; }
-h3 { font-size: 11.3pt; color: #10294d; margin: 11pt 0 4pt 0; break-after: avoid; }
-h4 { font-size: 10.3pt; margin: 9pt 0 3pt 0; break-after: avoid; }
-p { margin: 0 0 6pt 0; text-align: justify; hyphens: auto; }
-ul, ol { margin: 0 0 6pt 0; padding-left: 17pt; }
-li { margin: 1.5pt 0; }
-code { font-family: Consolas, 'Courier New', monospace; font-size: 8.8pt; background: #f3f4f6; padding: 0 2pt; }
-table { border-collapse: collapse; margin: 4pt 0 9pt 0; font-size: 8.3pt; width: auto; min-width: 60%; max-width: 100%; break-inside: avoid; }
-th, td { border-bottom: 0.5pt solid #d5d9df; padding: 2.2pt 4pt; text-align: left; vertical-align: top; }
-th { border-bottom: 1pt solid #555; font-weight: bold; }
-td.num, th.num { text-align: right; white-space: nowrap; }
-figure { margin: 8pt 0 10pt 0; text-align: center; break-inside: avoid; }
-figure img { max-width: 100%; max-height: 118mm; }
-figcaption { font-size: 8.6pt; color: #444; margin-top: 3pt; text-align: left; }
-blockquote { margin: 6pt 0; padding-left: 8pt; border-left: 2pt solid #c9d3e0; color: #444; }
-.appendix table { font-size: 7.4pt; }
-.refs p { text-align: left; margin-bottom: 2.5pt; padding-left: 18pt; text-indent: -18pt; font-size: 9.2pt; }
+h2 { font-family: 'Segoe UI', Calibri, sans-serif; font-weight: 700; font-size: 13.6pt; color: var(--navy);
+     margin: 18pt 0 6pt 0; padding-bottom: 3pt; border-bottom: 1.2pt solid var(--navy); break-after: avoid; }
+h3 { font-family: 'Segoe UI', Calibri, sans-serif; font-weight: 600; font-size: 11.2pt; color: var(--accent);
+     margin: 13pt 0 4pt 0; break-after: avoid; }
+h4 { font-family: 'Segoe UI', Calibri, sans-serif; font-weight: 600; font-size: 9.4pt; color: var(--navy);
+     margin: 10pt 0 3pt 0; break-after: avoid; }
+p { margin: 0 0 6pt 0; text-align: justify; hyphens: auto; orphans: 3; widows: 3; }
+p > strong:first-child { color: var(--navy); }
+ul, ol { margin: 0 0 7pt 0; padding-left: 16pt; }
+li { margin: 2pt 0; text-align: left; }
+li::marker { color: var(--accent); }
+code { font-family: Consolas, 'Courier New', monospace; font-size: 8.7pt; background: #eef2f7; color: #2b3a52;
+       padding: 0 1pt; border-radius: 2pt; }
+section.abstract { background: var(--soft); border-left: 3pt solid var(--accent); padding: 4pt 12pt 6pt 12pt;
+                   margin: 6pt 0 12pt 0; font-size: 9.9pt; }
+section.abstract h2 { border: none; margin: 4pt 0 4pt 0; padding: 0; font-size: 11.5pt; text-transform: uppercase;
+                      letter-spacing: 0.06em; color: var(--accent); }
+nav.toc { margin: 0 0 14pt 0; padding: 6pt 0 2pt 0; border-top: 0.6pt solid var(--rule); border-bottom: 0.6pt solid var(--rule);
+          font: 9pt 'Segoe UI', Calibri, sans-serif; break-inside: avoid; }
+nav.toc .h { font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 8pt; color: var(--accent);
+             margin-bottom: 3pt; }
+nav.toc ol { columns: 2; column-gap: 18pt; list-style: none; padding: 0; margin: 0 0 4pt 0; }
+nav.toc li { margin: 1.2pt 0; break-inside: avoid; }
+nav.toc a { color: var(--ink); }
+table { border-collapse: collapse; margin: 3pt 0 11pt 0; font: 8.7pt Calibri, 'Segoe UI', sans-serif;
+        font-variant-numeric: lining-nums tabular-nums; width: 100%; break-inside: avoid; }
+thead th { background: var(--navy); color: #fff; font-weight: 600; border: none; }
+th, td { padding: 2.6pt 5pt; text-align: left; vertical-align: top; border-bottom: 0.5pt solid #dde3ec; }
+tbody tr:nth-child(even) td { background: #f6f8fb; }
+tbody tr:last-child td { border-bottom: 1.2pt solid var(--navy); }
+tr.hl td { background: #e4eefa !important; }
+td.num, th.num { text-align: center; white-space: nowrap; }
+.appendix td.num, .appendix th.num { text-align: right; }
+.facts tr td { background: none !important; border: none !important; }
+p.tcap { font: 600 9.2pt 'Segoe UI', Calibri, sans-serif; color: var(--navy); margin: 10pt 0 3pt 0; text-align: left;
+         break-after: avoid; }
+p.tcap strong { color: var(--navy); }
+figure { margin: 10pt 0 12pt 0; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 112mm; }
+figcaption { font-size: 8.8pt; color: #4b5563; margin: 4pt auto 0 auto; max-width: 88%; text-align: center; }
+figcaption .flabel { font-weight: 700; color: var(--navy); }
+blockquote { margin: 6pt 0; padding-left: 8pt; border-left: 2pt solid var(--rule); color: #444; }
+.refs p { text-align: left; margin-bottom: 3pt; padding-left: 22pt; text-indent: -22pt; font-size: 9pt; }
+.appendix { break-before: page; }
+.appendix table { font-size: 7.7pt; }
+.appendix th, .appendix td { padding: 2pt 3.5pt; }
+.appendix td:first-child { white-space: nowrap; }
 """
 
 
@@ -84,6 +130,7 @@ def expand_includes(text: str, base: Path) -> str:
 
 
 def is_num(cell: str) -> bool:
+    cell = cell.replace("**", "")
     return bool(re.fullmatch(r"[\s+\-−0-9.,%±\[\]]+", cell)) and any(ch.isdigit() for ch in cell)
 
 
@@ -95,7 +142,8 @@ def table_html(rows: list[str]) -> str:
     out = ["<table><thead><tr>"] + [f"<th{cls(i)}>{inline(c)}</th>" for i, c in enumerate(head)]
     out.append("</tr></thead><tbody>")
     for r in body:
-        out.append("<tr>" + "".join(f"<td{cls(i)}>{inline(c)}</td>" for i, c in enumerate(r)) + "</tr>")
+        hl = ' class="hl"' if r and r[0].startswith("**") else ""
+        out.append(f"<tr{hl}>" + "".join(f"<td{cls(i)}>{inline(c)}</td>" for i, c in enumerate(r)) + "</tr>")
     return "".join(out) + "</tbody></table>"
 
 
@@ -176,6 +224,26 @@ def md_to_html(md: str, img_base: Path) -> str:
     return "\n".join(out)
 
 
+def style_body(body: str) -> str:
+    """Layout only (no text changes): abstract box, contents list, table and figure captions, heading anchors."""
+    heads = []
+
+    def anchor(m):
+        n = len(heads); heads.append(re.sub(r"<[^>]+>", "", m.group(1)))
+        return f'<h2 id="s{n}">{m.group(1)}</h2>'
+    body = re.sub(r"<h2>(.*?)</h2>", anchor, body)
+    # abstract in a shaded box
+    k = body.find('<h2 id="s0">Abstract</h2>')
+    if k >= 0:
+        e = body.find("<h2 ", k + 5)
+        items = "".join(f'<li><a href="#s{n}">{html.escape(h)}</a></li>' for n, h in enumerate(heads) if n > 0)
+        toc = f'<nav class="toc"><div class="h">Contents</div><ol>{items}</ol></nav>'
+        body = body[:k] + '<section class="abstract">' + body[k:e] + "</section>" + toc + body[e:]
+    body = re.sub(r"<p><strong>(Table \d+\.[^<]*)</strong>", r'<p class="tcap"><strong>\1</strong>', body)
+    body = re.sub(r"<figcaption>(Figure \d+\.)", r'<figcaption><span class="flabel">\1</span>', body)
+    return body
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--final", action="store_true", help="name the PDF without _DRAFT (only when Anas approves)")
@@ -203,10 +271,14 @@ def main():
     repo_html = (f'<a href="{html.escape(url)}">{html.escape(url)}</a> {html.escape(rest)}'.rstrip()
                  if url.startswith("http") else html.escape(repo))
     banner = f'<div class="banner">{html.escape(meta["status"])}</div>' if meta.get("status") and not a.final else ""
-    head = (f'<h1 class="title">{html.escape(meta.get("title", ""))}</h1>'
-            f'<div class="meta"><strong>{html.escape(meta.get("author", ""))}</strong> · {html.escape(meta.get("course", ""))}</div>'
-            f'<div class="meta">Repository: {repo_html}</div>'
-            f'<div class="meta">Built {dt.date.today().isoformat()}</div>{banner}')
+    body = style_body(body)
+    course = meta.get("course", "")
+    date = dt.date.today().strftime("%d %B %Y").lstrip("0")
+    head = (f'<header class="cover"><div class="kicker">{html.escape(course)}</div>'
+            f'<h1 class="title">{html.escape(meta.get("title", ""))}</h1>'
+            f'<table class="facts"><tr><td>Author</td><td><strong>{html.escape(meta.get("author", ""))}</strong></td></tr>'
+            f'<tr><td>Repository</td><td>{repo_html}</td></tr>'
+            f'<tr><td>Date</td><td>{date}</td></tr></table></header>{banner}')
     page = f'<!DOCTYPE html><html><head><meta charset="utf-8"><title>{html.escape(meta.get("title", ""))}</title>' \
            f"<style>{CSS}</style></head><body>{head}{body}</body></html>"
     bdir = ROOT / "report/build"; bdir.mkdir(parents=True, exist_ok=True)
