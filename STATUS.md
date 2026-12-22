@@ -76,7 +76,7 @@
 2. Read QMF (and the other core papers in `docs/LITERATURE.md`).
 3. Read and edit the IEEE Access draft (21 Dec; Claude drafted all sections at your request); fill the placeholders; check references.
 4. ✅ Public push + tag `practical-v1` done 21 Dec.
-5. ⏳ Full Restart (GPU stopped again), then record the demo with `demo/RECORDING_GUIDE.md` (no video exists yet, 22 Dec).
+5. ⏳ Record the demo: speak over `submission/Alqadhi_YZM5110_Practical_Demo_Silent.mp4` (see `demo/RECORDING_GUIDE.md`). The GPU is stopped again; `demo.py --cpu` works without it.
 6. Read the final report PDF `submission/Alqadhi_YZM5110_Practical.pdf` (built, tag `practical-v1`).
 7. Upload the PDF + demo recording + repo link by 23 Dec.
 8. Rehearse the talk: `presentation/Alqadhi_YZM5110_Practical_Talk.pptx` + `TALK_SCRIPT.md` (19 slides, about 6 min).

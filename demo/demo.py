@@ -8,7 +8,8 @@ Examples (from practical/, after the data setup in SETUP.md):
   ../project/.venv/Scripts/python.exe demo/demo.py --case conflict_failure         # a known failure
   ../project/.venv/Scripts/python.exe demo/demo.py --index 12 --condition depth_noise:3
   ../project/.venv/Scripts/python.exe demo/demo.py --npz my_scan.npz               # xyz [P,3], rgb [P,3] in 0..1
-Writes demo/out/<name>.png and prints the result.
+Add --cpu to run without an NVIDIA GPU: about 4 s per scan on the author's laptop, same final answers in the three
+cases, small differences in the numbers. Writes demo/out/<name>.png (or --out DIR) and prints the result.
 """
 from __future__ import annotations
 
@@ -34,6 +35,15 @@ from src.render import Renderer, to_numpy_images  # noqa: E402
 
 C_DEPTH, C_COLOUR, C_GATE, INK, INK2, GRID = "#257de0", "#f47230", "#00b894", "#1f1f1f", "#6b6b6b", "#e6e6e6"
 SHOW_VIEWS = (0, 3, 6)
+DEVICE_NOTE = "the first call includes GPU warm-up"
+
+
+def use_cpu():
+    """The project code calls .cuda(); on a machine without a working NVIDIA GPU, keep every tensor on the CPU."""
+    global DEVICE_NOTE
+    DEVICE_NOTE = "on the CPU, no GPU"
+    torch.Tensor.cuda = lambda self, *a, **k: self
+    torch.nn.Module.cuda = lambda self, *a, **k: self
 
 
 class Pipeline:
@@ -42,6 +52,8 @@ class Pipeline:
         self.t_d, self.t_c = float(z["t_d"]), float(z["t_c"])
         self.classes = [str(c) for c in z["classes"]]
         self.clip = Clip()
+        if "CPU" in DEVICE_NOTE:
+            self.clip.model.float(); self.clip.dtype = torch.float32  # half precision is very slow on a CPU
         self.r = Renderer()
         self.td = self.clip.texts(class_prompts(self.classes, DEPTH_TEMPLATE)).cpu().numpy()
         self.tc = self.clip.texts(class_prompts(self.classes, COLOUR_TEMPLATE)).cpu().numpy()
@@ -105,7 +117,7 @@ def describe(res, classes, true=None):
          f"  gate weight: depth {res['w']:.2f}, colour {1 - res['w']:.2f}\n  fused:      {f(res['p_fused'])}")
     if true is not None:
         s += f"   [true: {classes[true]} -> {'RIGHT' if int(np.argmax(res['p_fused'])) == true else 'WRONG'}]"
-    return s + f"\n  time {res['ms']:.0f} ms (render + CLIP + gate, one object; the first call includes GPU warm-up)"
+    return s + f"\n  time {res['ms']:.0f} ms (render + CLIP + gate, one object; {DEVICE_NOTE})"
 
 
 def main():
@@ -114,8 +126,12 @@ def main():
     ap.add_argument("--index", type=int, help="row of the test split")
     ap.add_argument("--condition", nargs="*", default=["clean:0"], help="e.g. clean:0 low_light:3 depth_noise:2")
     ap.add_argument("--npz", help="your own scan: xyz [P,3] and rgb [P,3] in 0..1")
+    ap.add_argument("--cpu", action="store_true", help="run on the CPU (no NVIDIA GPU needed)")
+    ap.add_argument("--out", default=str(ROOT / "demo/out"), help="folder for the picture")
     a = ap.parse_args()
-    out = ROOT / "demo/out"; out.mkdir(parents=True, exist_ok=True)
+    if a.cpu:
+        use_cpu()
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     pipe = Pipeline()
     runs = []  # (title, result, true)
     if a.npz:

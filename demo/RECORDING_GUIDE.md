@@ -4,6 +4,23 @@ The brief asks for a typical working example first, then a failing or degraded-i
 the contribution and each modality's role, and link to the results. The recording is the fallback in case the
 live demo fails.
 
+## Easy way: speak over the prepared video (3 minutes)
+`submission/Alqadhi_YZM5110_Practical_Demo_Silent.mp4` replays the real saved outputs of the three cases, with captions
+(built by `demo/make_demo_video.py`). Open it full screen, start a screen recording with the microphone on, play it and
+explain it in your own words. Save the recording as `submission/Alqadhi_YZM5110_Practical_Demo.mp4`.
+
+| time | on screen | idea to explain |
+|---|---|---|
+| 0:00 | title | who you are, and the question: depth or colour? |
+| 0:07 | how it works | one scan, two kinds of pictures, one small gate that sets the trust |
+| 0:29 | case 1, table | clean: trusts colour (0.97). Dark camera: trusts depth (1.00). Right both times |
+| 1:08 | case 2, bag | colour corrects depth. Camera off: only depth is left, so the answer is wrong |
+| 1:45 | case 3, box | the colour belongs to another object; the gate trusts it and says "bag" |
+| 2:24 | results | 38.0% gate, 33.6% colour, 25.0% depth; only 1.1 points over a confidence-only gate |
+| 2:46 | end | where the code is |
+
+No working GPU? Add `--cpu` to the commands below (about 4 s per scan) and `--out some_folder` to keep the saved pictures.
+
 ## Before recording
 1. Close other GPU programs.
 2. Open a terminal in `practical/` and run the three cases once, so the GPU is warm and the pictures exist:
