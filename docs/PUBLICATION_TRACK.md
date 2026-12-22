@@ -76,7 +76,7 @@ SIU 2026 https://siu2026.pirireis.edu.tr/en
 | ULIP-2 PointBERT | link in github.com/salesforce/ULIP README | not confirmed | Salesforce LICENSE.txt (not read) | not confirmed | — |
 Free space on D: 45.5 GB (11 Dec).
 
-## 7. Plan for a Q2 journal (21 Dec 2026, after Anas asked "is it ready for publication?")
+## 7. Plan for a Q2 journal (21 Dec 2026)
 **Verdict (21 Dec):** the IEEE Access draft (`report/ieee_access/`) is right in format but too thin for a journal:
 gain over a confidence-only gate ≈1 point (significant only on seen corruptions); 38% clean accuracy, OpenShape
 alone is stronger on ScanObjectNN; only one real second dataset (DTTD); label-free threshold from 4 broken cases,
