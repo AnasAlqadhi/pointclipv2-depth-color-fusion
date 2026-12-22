@@ -1,6 +1,6 @@
 # STATUS: where we are
 
-**Last updated:** 21 Dec 2026 · **Days left:** 2 (due Wed 23 Dec 2026) · **Phase:** 4 (test done) → 5 · **Plan: 80% done**
+**Last updated:** 22 Dec 2026 · **Days left:** 1 (due Wed 23 Dec 2026) · **Phase:** 4 (test done) → 5 · **Plan: 80% done**
 
 ## Publication track (after the course work, does not affect the report)
 - 12 Dec: all prepared runs finished (`results/pub/`, details in WORK_LOG 12 Dec).
@@ -76,15 +76,16 @@
 2. Read QMF (and the other core papers in `docs/LITERATURE.md`).
 3. Read and edit the IEEE Access draft (21 Dec; Claude drafted all sections at your request); fill the placeholders; check references.
 4. ✅ Public push + tag `practical-v1` done 21 Dec.
-5. Record the demo with `demo/RECORDING_GUIDE.md`.
-6. Read the whole report, approve → Claude builds the final PDF (`scripts/build_report.py --final`).
-7. Upload the PDF + repo link by 23 Dec.
+5. ⏳ Full Restart (GPU stopped again), then record the demo with `demo/RECORDING_GUIDE.md` (no video exists yet, 22 Dec).
+6. Read the final report PDF `submission/Alqadhi_YZM5110_Practical.pdf` (built, tag `practical-v1`).
+7. Upload the PDF + demo recording + repo link by 23 Dec.
+8. Rehearse the talk: `presentation/Alqadhi_YZM5110_Practical_Talk.pptx` + `TALK_SCRIPT.md` (19 slides, about 6 min).
 
 ## Next for Claude
 Course work: nothing left until Anas's steps above (then: push + tag, final PDF). Paper track: waiting on
 Anas's decision and the OmniObject3D account.
 
-## ✅ GPU fixed (17 Dec)
+## ⚠️ GPU stopped again (22 Dec: code 43, no CUDA); a full Restart fixed it on 17 Dec
 - After a full Restart (boot type 0x0) the NVIDIA GPU works again (it had been stopped by Windows, code 43,
   since 12 Dec). All 30 course tests pass, including the 3 GPU ones; pub tests 6 pass. The 3 demo cases run
   (first call ≈0.8 s, then ≈40–60 ms) and give byte-identical outputs to the saved ones. Ready to record.
